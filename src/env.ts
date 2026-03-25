@@ -3,7 +3,11 @@ import { z } from 'zod'
 
 export const env = createEnv({
 	server: {
-		SERVER_URL: z.string().url().optional(),
+		SERVER_URL: z.url().optional(),
+		KANEO_API_TOKEN: z.string(),
+		KANEO_API_URL: z.string(),
+		ANTHROPIC_API_KEY: z.string(),
+		ANTHROPIC_API_URL: z.string(),
 	},
 
 	/**
@@ -16,11 +20,14 @@ export const env = createEnv({
 		VITE_APP_TITLE: z.string().min(1).optional(),
 	},
 
-	/**
-	 * What object holds the environment variables at runtime. This is usually
-	 * `process.env` or `import.meta.env`.
-	 */
-	runtimeEnv: import.meta.env,
+	runtimeEnvStrict: {
+		ANTHROPIC_API_KEY: process.env.ANTHROPIC_API_KEY,
+		ANTHROPIC_API_URL: process.env.ANTHROPIC_API_URL,
+		KANEO_API_TOKEN: process.env.KANEO_API_TOKEN,
+		KANEO_API_URL: process.env.KANEO_API_URL,
+		SERVER_URL: process.env.SERVER_URL,
+		VITE_APP_TITLE: import.meta.env.VITE_APP_TITLE,
+	},
 
 	/**
 	 * By default, this library will feed the environment variables directly to

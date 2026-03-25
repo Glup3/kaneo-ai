@@ -3,6 +3,7 @@
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
 import type { AcceptOrganizationInvitationData, AcceptOrganizationInvitationErrors, AcceptOrganizationInvitationResponses, AddOrganizationTeamMemberData, AddOrganizationTeamMemberErrors, AddOrganizationTeamMemberResponses, ArchiveProjectData, ArchiveProjectResponses, AttachLabelToTaskData, AttachLabelToTaskResponses, BulkUpdateTasksData, BulkUpdateTasksResponses, CancelOrganizationInvitationData, CancelOrganizationInvitationErrors, CheckOrganizationSlugData, CheckOrganizationSlugErrors, ClearAllNotificationsData, ClearAllNotificationsResponses, CreateActivityData, CreateActivityResponses, CreateColumnData, CreateColumnResponses, CreateCommentData, CreateCommentResponses, CreateGitHubIntegrationData, CreateGitHubIntegrationResponses, CreateLabelData, CreateLabelResponses, CreateNotificationData, CreateNotificationResponses, CreateOrganizationData, CreateOrganizationErrors, CreateOrganizationResponses, CreateOrganizationTeamData, CreateOrganizationTeamErrors, CreateOrganizationTeamResponses, CreateProjectData, CreateProjectResponses, CreateTaskCommentData, CreateTaskCommentResponses, CreateTaskData, CreateTaskImageUploadData, CreateTaskImageUploadResponses, CreateTaskRelationData, CreateTaskRelationResponses, CreateTaskResponses, CreateTimeEntryData, CreateTimeEntryResponses, DeleteColumnData, DeleteColumnResponses, DeleteCommentData, DeleteCommentResponses, DeleteGitHubIntegrationData, DeleteGitHubIntegrationResponses, DeleteLabelData, DeleteLabelResponses, DeleteOrganizationData, DeleteOrganizationErrors, DeleteOrganizationResponses, DeleteProjectData, DeleteProjectResponses, DeleteTaskCommentData, DeleteTaskCommentResponses, DeleteTaskData, DeleteTaskRelationData, DeleteTaskRelationResponses, DeleteTaskResponses, DeleteWorkflowRuleData, DeleteWorkflowRuleResponses, DetachLabelFromTaskData, DetachLabelFromTaskResponses, ExportTasksData, ExportTasksResponses, FinalizeTaskImageUploadData, FinalizeTaskImageUploadResponses, GetActivitiesData, GetActivitiesResponses, GetAssetData, GetAssetResponses, GetColumnsData, GetColumnsResponses, GetConfigData, GetConfigResponses, GetExternalLinksByTaskData, GetExternalLinksByTaskResponses, GetGitHubAppInfoData, GetGitHubAppInfoResponses, GetGitHubIntegrationData, GetGitHubIntegrationResponses, GetInvitationDetailsData, GetInvitationDetailsResponses, GetLabelData, GetLabelResponses, GetOrganizationActiveMemberData, GetOrganizationActiveMemberErrors, GetOrganizationActiveMemberResponses, GetOrganizationActiveMemberRoleData, GetOrganizationActiveMemberRoleErrors, GetOrganizationFullOrganizationData, GetOrganizationFullOrganizationErrors, GetOrganizationFullOrganizationResponses, GetOrganizationInvitationData, GetOrganizationInvitationErrors, GetOrganizationInvitationResponses, GetProjectData, GetProjectResponses, GetSessionData, GetSessionResponses, GetTaskCommentsData, GetTaskCommentsResponses, GetTaskData, GetTaskLabelsData, GetTaskLabelsResponses, GetTaskRelationsData, GetTaskRelationsResponses, GetTaskResponses, GetTaskTimeEntriesData, GetTaskTimeEntriesResponses, GetTimeEntryData, GetTimeEntryResponses, GetUserPendingInvitationsData, GetUserPendingInvitationsResponses, GetWorkflowRulesData, GetWorkflowRulesResponses, GetWorkspaceLabelsData, GetWorkspaceLabelsResponses, GetWorkspaceMembersData, GetWorkspaceMembersResponses, GlobalSearchData, GlobalSearchResponses, HasOrganizationPermissionData, HasOrganizationPermissionErrors, HasOrganizationPermissionResponses, ImportGitHubIssuesData, ImportGitHubIssuesResponses, ImportTasksData, ImportTasksResponses, InviteOrganizationMemberData, InviteOrganizationMemberErrors, InviteOrganizationMemberResponses, LeaveOrganizationData, LeaveOrganizationErrors, ListGitHubRepositoriesData, ListGitHubRepositoriesResponses, ListNotificationsData, ListNotificationsResponses, ListOrganizationData, ListOrganizationErrors, ListOrganizationInvitationsData, ListOrganizationInvitationsErrors, ListOrganizationMembersData, ListOrganizationMembersErrors, ListOrganizationResponses, ListOrganizationTeamMembersData, ListOrganizationTeamMembersErrors, ListOrganizationTeamMembersResponses, ListOrganizationTeamsData, ListOrganizationTeamsErrors, ListOrganizationTeamsResponses, ListOrganizationUserInvitationsData, ListOrganizationUserInvitationsErrors, ListOrganizationUserInvitationsResponses, ListOrganizationUserTeamsData, ListOrganizationUserTeamsErrors, ListOrganizationUserTeamsResponses, ListProjectsData, ListProjectsResponses, ListTasksData, ListTasksResponses, MarkAllNotificationsAsReadData, MarkAllNotificationsAsReadResponses, MarkNotificationAsReadData, MarkNotificationAsReadResponses, RejectOrganizationInvitationData, RejectOrganizationInvitationErrors, RejectOrganizationInvitationResponses, RemoveOrganizationMemberData, RemoveOrganizationMemberErrors, RemoveOrganizationMemberResponses, RemoveOrganizationTeamData, RemoveOrganizationTeamErrors, RemoveOrganizationTeamMemberData, RemoveOrganizationTeamMemberErrors, RemoveOrganizationTeamMemberResponses, RemoveOrganizationTeamResponses, ReorderColumnsData, ReorderColumnsResponses, SetOrganizationActiveData, SetOrganizationActiveErrors, SetOrganizationActiveResponses, SetOrganizationActiveTeamData, SetOrganizationActiveTeamErrors, SetOrganizationActiveTeamResponses, UnarchiveProjectData, UnarchiveProjectResponses, UpdateColumnData, UpdateColumnResponses, UpdateCommentData, UpdateCommentResponses, UpdateGitHubIntegrationData, UpdateGitHubIntegrationErrors, UpdateGitHubIntegrationResponses, UpdateLabelData, UpdateLabelResponses, UpdateOrganizationData, UpdateOrganizationErrors, UpdateOrganizationMemberRoleData, UpdateOrganizationMemberRoleErrors, UpdateOrganizationMemberRoleResponses, UpdateOrganizationResponses, UpdateOrganizationTeamData, UpdateOrganizationTeamErrors, UpdateOrganizationTeamResponses, UpdateProjectData, UpdateProjectResponses, UpdateTaskAssigneeData, UpdateTaskAssigneeResponses, UpdateTaskCommentData, UpdateTaskCommentResponses, UpdateTaskData, UpdateTaskDescriptionData, UpdateTaskDescriptionResponses, UpdateTaskDueDateData, UpdateTaskDueDateResponses, UpdateTaskPriorityData, UpdateTaskPriorityResponses, UpdateTaskResponses, UpdateTaskStatusData, UpdateTaskStatusResponses, UpdateTaskTitleData, UpdateTaskTitleResponses, UpdateTimeEntryData, UpdateTimeEntryResponses, UpsertWorkflowRuleData, UpsertWorkflowRuleResponses, VerifyGitHubInstallationData, VerifyGitHubInstallationResponses } from './types.gen';
+import { zAcceptOrganizationInvitationData, zAcceptOrganizationInvitationResponse, zAddOrganizationTeamMemberData, zAddOrganizationTeamMemberResponse, zArchiveProjectData, zArchiveProjectResponse, zAttachLabelToTaskData, zAttachLabelToTaskResponse, zBulkUpdateTasksData, zBulkUpdateTasksResponse, zCancelOrganizationInvitationData, zCheckOrganizationSlugData, zClearAllNotificationsData, zClearAllNotificationsResponse, zCreateActivityData, zCreateActivityResponse, zCreateColumnData, zCreateCommentData, zCreateCommentResponse, zCreateGitHubIntegrationData, zCreateGitHubIntegrationResponse, zCreateLabelData, zCreateLabelResponse, zCreateNotificationData, zCreateNotificationResponse, zCreateOrganizationData, zCreateOrganizationResponse, zCreateOrganizationTeamData, zCreateOrganizationTeamResponse, zCreateProjectData, zCreateProjectResponse, zCreateTaskCommentData, zCreateTaskCommentResponse, zCreateTaskData, zCreateTaskImageUploadData, zCreateTaskRelationData, zCreateTaskRelationResponse, zCreateTaskResponse, zCreateTimeEntryData, zCreateTimeEntryResponse, zDeleteColumnData, zDeleteCommentData, zDeleteCommentResponse, zDeleteGitHubIntegrationData, zDeleteGitHubIntegrationResponse, zDeleteLabelData, zDeleteLabelResponse, zDeleteOrganizationData, zDeleteOrganizationResponse, zDeleteProjectData, zDeleteProjectResponse, zDeleteTaskCommentData, zDeleteTaskCommentResponse, zDeleteTaskData, zDeleteTaskRelationData, zDeleteTaskRelationResponse, zDeleteTaskResponse, zDeleteWorkflowRuleData, zDetachLabelFromTaskData, zDetachLabelFromTaskResponse, zExportTasksData, zFinalizeTaskImageUploadData, zGetActivitiesData, zGetActivitiesResponse, zGetAssetData, zGetColumnsData, zGetConfigData, zGetConfigResponse, zGetExternalLinksByTaskData, zGetExternalLinksByTaskResponse, zGetGitHubAppInfoData, zGetGitHubAppInfoResponse, zGetGitHubIntegrationData, zGetGitHubIntegrationResponse, zGetInvitationDetailsData, zGetInvitationDetailsResponse, zGetLabelData, zGetLabelResponse, zGetOrganizationActiveMemberData, zGetOrganizationActiveMemberResponse, zGetOrganizationActiveMemberRoleData, zGetOrganizationFullOrganizationData, zGetOrganizationFullOrganizationResponse, zGetOrganizationInvitationData, zGetOrganizationInvitationResponse, zGetProjectData, zGetProjectResponse, zGetSessionData, zGetTaskCommentsData, zGetTaskCommentsResponse, zGetTaskData, zGetTaskLabelsData, zGetTaskLabelsResponse, zGetTaskRelationsData, zGetTaskResponse, zGetTaskTimeEntriesData, zGetTaskTimeEntriesResponse, zGetTimeEntryData, zGetTimeEntryResponse, zGetUserPendingInvitationsData, zGetUserPendingInvitationsResponse, zGetWorkflowRulesData, zGetWorkspaceLabelsData, zGetWorkspaceLabelsResponse, zGetWorkspaceMembersData, zGetWorkspaceMembersResponse, zGlobalSearchData, zGlobalSearchResponse, zHasOrganizationPermissionData, zHasOrganizationPermissionResponse, zImportGitHubIssuesData, zImportGitHubIssuesResponse, zImportTasksData, zInviteOrganizationMemberData, zInviteOrganizationMemberResponse, zLeaveOrganizationData, zListGitHubRepositoriesData, zListGitHubRepositoriesResponse, zListNotificationsData, zListNotificationsResponse, zListOrganizationData, zListOrganizationInvitationsData, zListOrganizationMembersData, zListOrganizationResponse, zListOrganizationTeamMembersData, zListOrganizationTeamMembersResponse, zListOrganizationTeamsData, zListOrganizationTeamsResponse, zListOrganizationUserInvitationsData, zListOrganizationUserInvitationsResponse, zListOrganizationUserTeamsData, zListOrganizationUserTeamsResponse, zListProjectsData, zListProjectsResponse, zListTasksData, zMarkAllNotificationsAsReadData, zMarkAllNotificationsAsReadResponse, zMarkNotificationAsReadData, zMarkNotificationAsReadResponse, zRejectOrganizationInvitationData, zRejectOrganizationInvitationResponse, zRemoveOrganizationMemberData, zRemoveOrganizationMemberResponse, zRemoveOrganizationTeamData, zRemoveOrganizationTeamMemberData, zRemoveOrganizationTeamMemberResponse, zRemoveOrganizationTeamResponse, zReorderColumnsData, zSetOrganizationActiveData, zSetOrganizationActiveResponse, zSetOrganizationActiveTeamData, zSetOrganizationActiveTeamResponse, zUnarchiveProjectData, zUnarchiveProjectResponse, zUpdateColumnData, zUpdateCommentData, zUpdateCommentResponse, zUpdateGitHubIntegrationData, zUpdateGitHubIntegrationResponse, zUpdateLabelData, zUpdateLabelResponse, zUpdateOrganizationData, zUpdateOrganizationMemberRoleData, zUpdateOrganizationMemberRoleResponse, zUpdateOrganizationResponse, zUpdateOrganizationTeamData, zUpdateOrganizationTeamResponse, zUpdateProjectData, zUpdateProjectResponse, zUpdateTaskAssigneeData, zUpdateTaskAssigneeResponse, zUpdateTaskCommentData, zUpdateTaskCommentResponse, zUpdateTaskData, zUpdateTaskDescriptionData, zUpdateTaskDescriptionResponse, zUpdateTaskDueDateData, zUpdateTaskDueDateResponse, zUpdateTaskPriorityData, zUpdateTaskPriorityResponse, zUpdateTaskResponse, zUpdateTaskStatusData, zUpdateTaskStatusResponse, zUpdateTaskTitleData, zUpdateTaskTitleResponse, zUpdateTimeEntryData, zUpdateTimeEntryResponse, zUpsertWorkflowRuleData, zVerifyGitHubInstallationData, zVerifyGitHubInstallationResponse } from './zod.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean> = Options2<TData, ThrowOnError> & {
     /**
@@ -23,14 +24,22 @@ export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends 
  *
  * Get the current authenticated session
  */
-export const getSession = <ThrowOnError extends boolean = false>(options?: Options<GetSessionData, ThrowOnError>) => (options?.client ?? client).get<GetSessionResponses, unknown, ThrowOnError>({ url: '/auth/get-session', ...options });
+export const getSession = <ThrowOnError extends boolean = false>(options?: Options<GetSessionData, ThrowOnError>) => (options?.client ?? client).get<GetSessionResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetSessionData.parseAsync(data),
+    url: '/auth/get-session',
+    ...options
+});
 
 /**
  * Get Asset
  *
  * Download an uploaded asset by ID
  */
-export const getAsset = <ThrowOnError extends boolean = false>(options: Options<GetAssetData, ThrowOnError>) => (options.client ?? client).get<GetAssetResponses, unknown, ThrowOnError>({ url: '/asset/{id}', ...options });
+export const getAsset = <ThrowOnError extends boolean = false>(options: Options<GetAssetData, ThrowOnError>) => (options.client ?? client).get<GetAssetResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetAssetData.parseAsync(data),
+    url: '/asset/{id}',
+    ...options
+});
 
 /**
  * Get Config
@@ -38,6 +47,8 @@ export const getAsset = <ThrowOnError extends boolean = false>(options: Options<
  * Get application settings and configuration
  */
 export const getConfig = <ThrowOnError extends boolean = false>(options?: Options<GetConfigData, ThrowOnError>) => (options?.client ?? client).get<GetConfigResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetConfigData.parseAsync(data),
+    responseValidator: async (data) => await zGetConfigResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/config',
     ...options
@@ -49,6 +60,8 @@ export const getConfig = <ThrowOnError extends boolean = false>(options?: Option
  * Get all projects in a workspace
  */
 export const listProjects = <ThrowOnError extends boolean = false>(options: Options<ListProjectsData, ThrowOnError>) => (options.client ?? client).get<ListProjectsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zListProjectsData.parseAsync(data),
+    responseValidator: async (data) => await zListProjectsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project',
     ...options
@@ -60,6 +73,8 @@ export const listProjects = <ThrowOnError extends boolean = false>(options: Opti
  * Create a new project in a workspace
  */
 export const createProject = <ThrowOnError extends boolean = false>(options: Options<CreateProjectData, ThrowOnError>) => (options.client ?? client).post<CreateProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateProjectData.parseAsync(data),
+    responseValidator: async (data) => await zCreateProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project',
     ...options,
@@ -75,6 +90,8 @@ export const createProject = <ThrowOnError extends boolean = false>(options: Opt
  * Delete a project by ID
  */
 export const deleteProject = <ThrowOnError extends boolean = false>(options: Options<DeleteProjectData, ThrowOnError>) => (options.client ?? client).delete<DeleteProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteProjectData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project/{id}',
     ...options
@@ -86,6 +103,8 @@ export const deleteProject = <ThrowOnError extends boolean = false>(options: Opt
  * Get a specific project by ID
  */
 export const getProject = <ThrowOnError extends boolean = false>(options: Options<GetProjectData, ThrowOnError>) => (options.client ?? client).get<GetProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetProjectData.parseAsync(data),
+    responseValidator: async (data) => await zGetProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project/{id}',
     ...options
@@ -97,6 +116,8 @@ export const getProject = <ThrowOnError extends boolean = false>(options: Option
  * Update an existing project
  */
 export const updateProject = <ThrowOnError extends boolean = false>(options: Options<UpdateProjectData, ThrowOnError>) => (options.client ?? client).put<UpdateProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateProjectData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project/{id}',
     ...options,
@@ -112,6 +133,8 @@ export const updateProject = <ThrowOnError extends boolean = false>(options: Opt
  * Archive a project by ID
  */
 export const archiveProject = <ThrowOnError extends boolean = false>(options: Options<ArchiveProjectData, ThrowOnError>) => (options.client ?? client).put<ArchiveProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zArchiveProjectData.parseAsync(data),
+    responseValidator: async (data) => await zArchiveProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project/{id}/archive',
     ...options
@@ -123,6 +146,8 @@ export const archiveProject = <ThrowOnError extends boolean = false>(options: Op
  * Unarchive a project by ID
  */
 export const unarchiveProject = <ThrowOnError extends boolean = false>(options: Options<UnarchiveProjectData, ThrowOnError>) => (options.client ?? client).put<UnarchiveProjectResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUnarchiveProjectData.parseAsync(data),
+    responseValidator: async (data) => await zUnarchiveProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/project/{id}/unarchive',
     ...options
@@ -134,6 +159,7 @@ export const unarchiveProject = <ThrowOnError extends boolean = false>(options: 
  * Get all tasks for a specific project
  */
 export const listTasks = <ThrowOnError extends boolean = false>(options: Options<ListTasksData, ThrowOnError>) => (options.client ?? client).get<ListTasksResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zListTasksData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/tasks/{projectId}',
     ...options
@@ -145,6 +171,8 @@ export const listTasks = <ThrowOnError extends boolean = false>(options: Options
  * Perform bulk operations on multiple tasks
  */
 export const bulkUpdateTasks = <ThrowOnError extends boolean = false>(options: Options<BulkUpdateTasksData, ThrowOnError>) => (options.client ?? client).patch<BulkUpdateTasksResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zBulkUpdateTasksData.parseAsync(data),
+    responseValidator: async (data) => await zBulkUpdateTasksResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/bulk',
     ...options,
@@ -160,6 +188,8 @@ export const bulkUpdateTasks = <ThrowOnError extends boolean = false>(options: O
  * Create a new task in a project
  */
 export const createTask = <ThrowOnError extends boolean = false>(options: Options<CreateTaskData, ThrowOnError>) => (options.client ?? client).post<CreateTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateTaskData.parseAsync(data),
+    responseValidator: async (data) => await zCreateTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/{projectId}',
     ...options,
@@ -175,6 +205,8 @@ export const createTask = <ThrowOnError extends boolean = false>(options: Option
  * Delete a task by ID
  */
 export const deleteTask = <ThrowOnError extends boolean = false>(options: Options<DeleteTaskData, ThrowOnError>) => (options.client ?? client).delete<DeleteTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteTaskData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/{id}',
     ...options
@@ -186,6 +218,8 @@ export const deleteTask = <ThrowOnError extends boolean = false>(options: Option
  * Get a specific task by ID
  */
 export const getTask = <ThrowOnError extends boolean = false>(options: Options<GetTaskData, ThrowOnError>) => (options.client ?? client).get<GetTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTaskData.parseAsync(data),
+    responseValidator: async (data) => await zGetTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/{id}',
     ...options
@@ -197,6 +231,8 @@ export const getTask = <ThrowOnError extends boolean = false>(options: Options<G
  * Update all fields of a task
  */
 export const updateTask = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/{id}',
     ...options,
@@ -212,6 +248,7 @@ export const updateTask = <ThrowOnError extends boolean = false>(options: Option
  * Export all tasks from a project
  */
 export const exportTasks = <ThrowOnError extends boolean = false>(options: Options<ExportTasksData, ThrowOnError>) => (options.client ?? client).get<ExportTasksResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zExportTasksData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/export/{projectId}',
     ...options
@@ -223,6 +260,7 @@ export const exportTasks = <ThrowOnError extends boolean = false>(options: Optio
  * Import multiple tasks into a project
  */
 export const importTasks = <ThrowOnError extends boolean = false>(options: Options<ImportTasksData, ThrowOnError>) => (options.client ?? client).post<ImportTasksResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zImportTasksData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/import/{projectId}',
     ...options,
@@ -238,6 +276,8 @@ export const importTasks = <ThrowOnError extends boolean = false>(options: Optio
  * Update only the status of a task
  */
 export const updateTaskStatus = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskStatusData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskStatusResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskStatusData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskStatusResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/status/{id}',
     ...options,
@@ -253,6 +293,8 @@ export const updateTaskStatus = <ThrowOnError extends boolean = false>(options: 
  * Update only the priority of a task
  */
 export const updateTaskPriority = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskPriorityData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskPriorityResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskPriorityData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskPriorityResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/priority/{id}',
     ...options,
@@ -268,6 +310,8 @@ export const updateTaskPriority = <ThrowOnError extends boolean = false>(options
  * Assign or unassign a task to a user
  */
 export const updateTaskAssignee = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskAssigneeData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskAssigneeResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskAssigneeData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskAssigneeResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/assignee/{id}',
     ...options,
@@ -283,6 +327,8 @@ export const updateTaskAssignee = <ThrowOnError extends boolean = false>(options
  * Update only the due date of a task
  */
 export const updateTaskDueDate = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskDueDateData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskDueDateResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskDueDateData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskDueDateResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/due-date/{id}',
     ...options,
@@ -298,6 +344,8 @@ export const updateTaskDueDate = <ThrowOnError extends boolean = false>(options:
  * Update only the title of a task
  */
 export const updateTaskTitle = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskTitleData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskTitleResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskTitleData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskTitleResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/title/{id}',
     ...options,
@@ -313,6 +361,7 @@ export const updateTaskTitle = <ThrowOnError extends boolean = false>(options: O
  * Create a presigned image upload URL for a task description or comment
  */
 export const createTaskImageUpload = <ThrowOnError extends boolean = false>(options: Options<CreateTaskImageUploadData, ThrowOnError>) => (options.client ?? client).put<CreateTaskImageUploadResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateTaskImageUploadData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/image-upload/{id}',
     ...options,
@@ -328,6 +377,7 @@ export const createTaskImageUpload = <ThrowOnError extends boolean = false>(opti
  * Finalize an uploaded task image and create a private asset record
  */
 export const finalizeTaskImageUpload = <ThrowOnError extends boolean = false>(options: Options<FinalizeTaskImageUploadData, ThrowOnError>) => (options.client ?? client).post<FinalizeTaskImageUploadResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zFinalizeTaskImageUploadData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/image-upload/{id}/finalize',
     ...options,
@@ -343,6 +393,8 @@ export const finalizeTaskImageUpload = <ThrowOnError extends boolean = false>(op
  * Update only the description of a task
  */
 export const updateTaskDescription = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskDescriptionData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskDescriptionResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskDescriptionData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskDescriptionResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/description/{id}',
     ...options,
@@ -358,6 +410,7 @@ export const updateTaskDescription = <ThrowOnError extends boolean = false>(opti
  * Get all columns for a project
  */
 export const getColumns = <ThrowOnError extends boolean = false>(options: Options<GetColumnsData, ThrowOnError>) => (options.client ?? client).get<GetColumnsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetColumnsData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/column/{projectId}',
     ...options
@@ -369,6 +422,7 @@ export const getColumns = <ThrowOnError extends boolean = false>(options: Option
  * Create a new column in a project
  */
 export const createColumn = <ThrowOnError extends boolean = false>(options: Options<CreateColumnData, ThrowOnError>) => (options.client ?? client).post<CreateColumnResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateColumnData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/column/{projectId}',
     ...options,
@@ -384,6 +438,7 @@ export const createColumn = <ThrowOnError extends boolean = false>(options: Opti
  * Reorder columns in a project
  */
 export const reorderColumns = <ThrowOnError extends boolean = false>(options: Options<ReorderColumnsData, ThrowOnError>) => (options.client ?? client).put<ReorderColumnsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zReorderColumnsData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/column/reorder/{projectId}',
     ...options,
@@ -399,6 +454,7 @@ export const reorderColumns = <ThrowOnError extends boolean = false>(options: Op
  * Delete a column
  */
 export const deleteColumn = <ThrowOnError extends boolean = false>(options: Options<DeleteColumnData, ThrowOnError>) => (options.client ?? client).delete<DeleteColumnResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteColumnData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/column/{id}',
     ...options
@@ -410,6 +466,7 @@ export const deleteColumn = <ThrowOnError extends boolean = false>(options: Opti
  * Update a column
  */
 export const updateColumn = <ThrowOnError extends boolean = false>(options: Options<UpdateColumnData, ThrowOnError>) => (options.client ?? client).put<UpdateColumnResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateColumnData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/column/{id}',
     ...options,
@@ -425,6 +482,8 @@ export const updateColumn = <ThrowOnError extends boolean = false>(options: Opti
  * Get all activities for a specific task
  */
 export const getActivities = <ThrowOnError extends boolean = false>(options: Options<GetActivitiesData, ThrowOnError>) => (options.client ?? client).get<GetActivitiesResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetActivitiesData.parseAsync(data),
+    responseValidator: async (data) => await zGetActivitiesResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/activity/{taskId}',
     ...options
@@ -436,6 +495,8 @@ export const getActivities = <ThrowOnError extends boolean = false>(options: Opt
  * Create a new activity (system-generated event)
  */
 export const createActivity = <ThrowOnError extends boolean = false>(options: Options<CreateActivityData, ThrowOnError>) => (options.client ?? client).post<CreateActivityResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateActivityData.parseAsync(data),
+    responseValidator: async (data) => await zCreateActivityResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/activity/create',
     ...options,
@@ -451,6 +512,8 @@ export const createActivity = <ThrowOnError extends boolean = false>(options: Op
  * Delete a comment
  */
 export const deleteComment = <ThrowOnError extends boolean = false>(options: Options<DeleteCommentData, ThrowOnError>) => (options.client ?? client).delete<DeleteCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteCommentData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/activity/comment',
     ...options,
@@ -466,6 +529,8 @@ export const deleteComment = <ThrowOnError extends boolean = false>(options: Opt
  * Create a new comment on a task
  */
 export const createComment = <ThrowOnError extends boolean = false>(options: Options<CreateCommentData, ThrowOnError>) => (options.client ?? client).post<CreateCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateCommentData.parseAsync(data),
+    responseValidator: async (data) => await zCreateCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/activity/comment',
     ...options,
@@ -481,6 +546,8 @@ export const createComment = <ThrowOnError extends boolean = false>(options: Opt
  * Update an existing comment
  */
 export const updateComment = <ThrowOnError extends boolean = false>(options: Options<UpdateCommentData, ThrowOnError>) => (options.client ?? client).put<UpdateCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateCommentData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/activity/comment',
     ...options,
@@ -496,6 +563,8 @@ export const updateComment = <ThrowOnError extends boolean = false>(options: Opt
  * Get all comments for a specific task
  */
 export const getTaskComments = <ThrowOnError extends boolean = false>(options: Options<GetTaskCommentsData, ThrowOnError>) => (options.client ?? client).get<GetTaskCommentsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTaskCommentsData.parseAsync(data),
+    responseValidator: async (data) => await zGetTaskCommentsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/comment/{taskId}',
     ...options
@@ -507,6 +576,8 @@ export const getTaskComments = <ThrowOnError extends boolean = false>(options: O
  * Create a new comment on a task
  */
 export const createTaskComment = <ThrowOnError extends boolean = false>(options: Options<CreateTaskCommentData, ThrowOnError>) => (options.client ?? client).post<CreateTaskCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateTaskCommentData.parseAsync(data),
+    responseValidator: async (data) => await zCreateTaskCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/comment/{taskId}',
     ...options,
@@ -522,6 +593,8 @@ export const createTaskComment = <ThrowOnError extends boolean = false>(options:
  * Delete a comment (author only)
  */
 export const deleteTaskComment = <ThrowOnError extends boolean = false>(options: Options<DeleteTaskCommentData, ThrowOnError>) => (options.client ?? client).delete<DeleteTaskCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteTaskCommentData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteTaskCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/comment/{id}',
     ...options
@@ -533,6 +606,8 @@ export const deleteTaskComment = <ThrowOnError extends boolean = false>(options:
  * Update an existing comment (author only)
  */
 export const updateTaskComment = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskCommentData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskCommentResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTaskCommentData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTaskCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/comment/{id}',
     ...options,
@@ -548,6 +623,8 @@ export const updateTaskComment = <ThrowOnError extends boolean = false>(options:
  * Get all time entries for a specific task
  */
 export const getTaskTimeEntries = <ThrowOnError extends boolean = false>(options: Options<GetTaskTimeEntriesData, ThrowOnError>) => (options.client ?? client).get<GetTaskTimeEntriesResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTaskTimeEntriesData.parseAsync(data),
+    responseValidator: async (data) => await zGetTaskTimeEntriesResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/time-entry/task/{taskId}',
     ...options
@@ -559,6 +636,8 @@ export const getTaskTimeEntries = <ThrowOnError extends boolean = false>(options
  * Get a specific time entry by ID
  */
 export const getTimeEntry = <ThrowOnError extends boolean = false>(options: Options<GetTimeEntryData, ThrowOnError>) => (options.client ?? client).get<GetTimeEntryResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTimeEntryData.parseAsync(data),
+    responseValidator: async (data) => await zGetTimeEntryResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/time-entry/{id}',
     ...options
@@ -570,6 +649,8 @@ export const getTimeEntry = <ThrowOnError extends boolean = false>(options: Opti
  * Update an existing time entry
  */
 export const updateTimeEntry = <ThrowOnError extends boolean = false>(options: Options<UpdateTimeEntryData, ThrowOnError>) => (options.client ?? client).put<UpdateTimeEntryResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateTimeEntryData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateTimeEntryResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/time-entry/{id}',
     ...options,
@@ -585,6 +666,8 @@ export const updateTimeEntry = <ThrowOnError extends boolean = false>(options: O
  * Create a new time entry for a task
  */
 export const createTimeEntry = <ThrowOnError extends boolean = false>(options: Options<CreateTimeEntryData, ThrowOnError>) => (options.client ?? client).post<CreateTimeEntryResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateTimeEntryData.parseAsync(data),
+    responseValidator: async (data) => await zCreateTimeEntryResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/time-entry',
     ...options,
@@ -600,6 +683,8 @@ export const createTimeEntry = <ThrowOnError extends boolean = false>(options: O
  * Get all labels assigned to a specific task
  */
 export const getTaskLabels = <ThrowOnError extends boolean = false>(options: Options<GetTaskLabelsData, ThrowOnError>) => (options.client ?? client).get<GetTaskLabelsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTaskLabelsData.parseAsync(data),
+    responseValidator: async (data) => await zGetTaskLabelsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/task/{taskId}',
     ...options
@@ -611,6 +696,8 @@ export const getTaskLabels = <ThrowOnError extends boolean = false>(options: Opt
  * Get all labels for a specific workspace
  */
 export const getWorkspaceLabels = <ThrowOnError extends boolean = false>(options: Options<GetWorkspaceLabelsData, ThrowOnError>) => (options.client ?? client).get<GetWorkspaceLabelsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetWorkspaceLabelsData.parseAsync(data),
+    responseValidator: async (data) => await zGetWorkspaceLabelsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/workspace/{workspaceId}',
     ...options
@@ -622,6 +709,8 @@ export const getWorkspaceLabels = <ThrowOnError extends boolean = false>(options
  * Create a new label in a workspace
  */
 export const createLabel = <ThrowOnError extends boolean = false>(options: Options<CreateLabelData, ThrowOnError>) => (options.client ?? client).post<CreateLabelResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateLabelData.parseAsync(data),
+    responseValidator: async (data) => await zCreateLabelResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label',
     ...options,
@@ -637,6 +726,8 @@ export const createLabel = <ThrowOnError extends boolean = false>(options: Optio
  * Delete a label by ID
  */
 export const deleteLabel = <ThrowOnError extends boolean = false>(options: Options<DeleteLabelData, ThrowOnError>) => (options.client ?? client).delete<DeleteLabelResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteLabelData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteLabelResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/{id}',
     ...options
@@ -648,6 +739,8 @@ export const deleteLabel = <ThrowOnError extends boolean = false>(options: Optio
  * Get a specific label by ID
  */
 export const getLabel = <ThrowOnError extends boolean = false>(options: Options<GetLabelData, ThrowOnError>) => (options.client ?? client).get<GetLabelResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetLabelData.parseAsync(data),
+    responseValidator: async (data) => await zGetLabelResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/{id}',
     ...options
@@ -659,6 +752,8 @@ export const getLabel = <ThrowOnError extends boolean = false>(options: Options<
  * Update an existing label
  */
 export const updateLabel = <ThrowOnError extends boolean = false>(options: Options<UpdateLabelData, ThrowOnError>) => (options.client ?? client).put<UpdateLabelResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateLabelData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateLabelResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/{id}',
     ...options,
@@ -674,6 +769,8 @@ export const updateLabel = <ThrowOnError extends boolean = false>(options: Optio
  * Detach a label from its current task
  */
 export const detachLabelFromTask = <ThrowOnError extends boolean = false>(options: Options<DetachLabelFromTaskData, ThrowOnError>) => (options.client ?? client).delete<DetachLabelFromTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDetachLabelFromTaskData.parseAsync(data),
+    responseValidator: async (data) => await zDetachLabelFromTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/{id}/task',
     ...options
@@ -685,6 +782,8 @@ export const detachLabelFromTask = <ThrowOnError extends boolean = false>(option
  * Attach an existing label to a task
  */
 export const attachLabelToTask = <ThrowOnError extends boolean = false>(options: Options<AttachLabelToTaskData, ThrowOnError>) => (options.client ?? client).put<AttachLabelToTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zAttachLabelToTaskData.parseAsync(data),
+    responseValidator: async (data) => await zAttachLabelToTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/label/{id}/task',
     ...options,
@@ -700,6 +799,8 @@ export const attachLabelToTask = <ThrowOnError extends boolean = false>(options:
  * Get all notifications for the current user
  */
 export const listNotifications = <ThrowOnError extends boolean = false>(options?: Options<ListNotificationsData, ThrowOnError>) => (options?.client ?? client).get<ListNotificationsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zListNotificationsData.parseAsync(data),
+    responseValidator: async (data) => await zListNotificationsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/notification',
     ...options
@@ -711,6 +812,8 @@ export const listNotifications = <ThrowOnError extends boolean = false>(options?
  * Create a new notification for a user
  */
 export const createNotification = <ThrowOnError extends boolean = false>(options: Options<CreateNotificationData, ThrowOnError>) => (options.client ?? client).post<CreateNotificationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateNotificationData.parseAsync(data),
+    responseValidator: async (data) => await zCreateNotificationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/notification',
     ...options,
@@ -726,6 +829,8 @@ export const createNotification = <ThrowOnError extends boolean = false>(options
  * Mark a specific notification as read
  */
 export const markNotificationAsRead = <ThrowOnError extends boolean = false>(options: Options<MarkNotificationAsReadData, ThrowOnError>) => (options.client ?? client).patch<MarkNotificationAsReadResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zMarkNotificationAsReadData.parseAsync(data),
+    responseValidator: async (data) => await zMarkNotificationAsReadResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/notification/{id}/read',
     ...options
@@ -737,6 +842,8 @@ export const markNotificationAsRead = <ThrowOnError extends boolean = false>(opt
  * Mark all notifications as read for the current user
  */
 export const markAllNotificationsAsRead = <ThrowOnError extends boolean = false>(options?: Options<MarkAllNotificationsAsReadData, ThrowOnError>) => (options?.client ?? client).patch<MarkAllNotificationsAsReadResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zMarkAllNotificationsAsReadData.parseAsync(data),
+    responseValidator: async (data) => await zMarkAllNotificationsAsReadResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/notification/read-all',
     ...options
@@ -748,6 +855,8 @@ export const markAllNotificationsAsRead = <ThrowOnError extends boolean = false>
  * Clear all notifications for the current user
  */
 export const clearAllNotifications = <ThrowOnError extends boolean = false>(options?: Options<ClearAllNotificationsData, ThrowOnError>) => (options?.client ?? client).delete<ClearAllNotificationsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zClearAllNotificationsData.parseAsync(data),
+    responseValidator: async (data) => await zClearAllNotificationsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/notification/clear-all',
     ...options
@@ -759,6 +868,8 @@ export const clearAllNotifications = <ThrowOnError extends boolean = false>(opti
  * Search across tasks, projects, workspaces, comments, and activities
  */
 export const globalSearch = <ThrowOnError extends boolean = false>(options: Options<GlobalSearchData, ThrowOnError>) => (options.client ?? client).get<GlobalSearchResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGlobalSearchData.parseAsync(data),
+    responseValidator: async (data) => await zGlobalSearchResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/search',
     ...options
@@ -770,6 +881,8 @@ export const globalSearch = <ThrowOnError extends boolean = false>(options: Opti
  * Get GitHub app configuration information
  */
 export const getGitHubAppInfo = <ThrowOnError extends boolean = false>(options?: Options<GetGitHubAppInfoData, ThrowOnError>) => (options?.client ?? client).get<GetGitHubAppInfoResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetGitHubAppInfoData.parseAsync(data),
+    responseValidator: async (data) => await zGetGitHubAppInfoResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/app-info',
     ...options
@@ -781,6 +894,8 @@ export const getGitHubAppInfo = <ThrowOnError extends boolean = false>(options?:
  * List all accessible GitHub repositories
  */
 export const listGitHubRepositories = <ThrowOnError extends boolean = false>(options?: Options<ListGitHubRepositoriesData, ThrowOnError>) => (options?.client ?? client).get<ListGitHubRepositoriesResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zListGitHubRepositoriesData.parseAsync(data),
+    responseValidator: async (data) => await zListGitHubRepositoriesResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/repositories',
     ...options
@@ -792,6 +907,8 @@ export const listGitHubRepositories = <ThrowOnError extends boolean = false>(opt
  * Verify GitHub app installation for a repository
  */
 export const verifyGitHubInstallation = <ThrowOnError extends boolean = false>(options: Options<VerifyGitHubInstallationData, ThrowOnError>) => (options.client ?? client).post<VerifyGitHubInstallationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zVerifyGitHubInstallationData.parseAsync(data),
+    responseValidator: async (data) => await zVerifyGitHubInstallationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/verify',
     ...options,
@@ -807,6 +924,8 @@ export const verifyGitHubInstallation = <ThrowOnError extends boolean = false>(o
  * Delete GitHub integration for a project
  */
 export const deleteGitHubIntegration = <ThrowOnError extends boolean = false>(options: Options<DeleteGitHubIntegrationData, ThrowOnError>) => (options.client ?? client).delete<DeleteGitHubIntegrationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteGitHubIntegrationData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteGitHubIntegrationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/project/{projectId}',
     ...options
@@ -818,6 +937,8 @@ export const deleteGitHubIntegration = <ThrowOnError extends boolean = false>(op
  * Get GitHub integration for a project
  */
 export const getGitHubIntegration = <ThrowOnError extends boolean = false>(options: Options<GetGitHubIntegrationData, ThrowOnError>) => (options.client ?? client).get<GetGitHubIntegrationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetGitHubIntegrationData.parseAsync(data),
+    responseValidator: async (data) => await zGetGitHubIntegrationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/project/{projectId}',
     ...options
@@ -829,6 +950,8 @@ export const getGitHubIntegration = <ThrowOnError extends boolean = false>(optio
  * Update GitHub integration settings
  */
 export const updateGitHubIntegration = <ThrowOnError extends boolean = false>(options: Options<UpdateGitHubIntegrationData, ThrowOnError>) => (options.client ?? client).patch<UpdateGitHubIntegrationResponses, UpdateGitHubIntegrationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateGitHubIntegrationData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateGitHubIntegrationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/project/{projectId}',
     ...options,
@@ -844,6 +967,8 @@ export const updateGitHubIntegration = <ThrowOnError extends boolean = false>(op
  * Create a new GitHub integration for a project
  */
 export const createGitHubIntegration = <ThrowOnError extends boolean = false>(options: Options<CreateGitHubIntegrationData, ThrowOnError>) => (options.client ?? client).post<CreateGitHubIntegrationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateGitHubIntegrationData.parseAsync(data),
+    responseValidator: async (data) => await zCreateGitHubIntegrationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/project/{projectId}',
     ...options,
@@ -859,6 +984,8 @@ export const createGitHubIntegration = <ThrowOnError extends boolean = false>(op
  * Import GitHub issues as tasks
  */
 export const importGitHubIssues = <ThrowOnError extends boolean = false>(options: Options<ImportGitHubIssuesData, ThrowOnError>) => (options.client ?? client).post<ImportGitHubIssuesResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zImportGitHubIssuesData.parseAsync(data),
+    responseValidator: async (data) => await zImportGitHubIssuesResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/github-integration/import-issues',
     ...options,
@@ -874,6 +1001,7 @@ export const importGitHubIssues = <ThrowOnError extends boolean = false>(options
  * Get all relations for a task
  */
 export const getTaskRelations = <ThrowOnError extends boolean = false>(options: Options<GetTaskRelationsData, ThrowOnError>) => (options.client ?? client).get<GetTaskRelationsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetTaskRelationsData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task-relation/{taskId}',
     ...options
@@ -885,6 +1013,8 @@ export const getTaskRelations = <ThrowOnError extends boolean = false>(options: 
  * Create a relation between two tasks
  */
 export const createTaskRelation = <ThrowOnError extends boolean = false>(options: Options<CreateTaskRelationData, ThrowOnError>) => (options.client ?? client).post<CreateTaskRelationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zCreateTaskRelationData.parseAsync(data),
+    responseValidator: async (data) => await zCreateTaskRelationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task-relation',
     ...options,
@@ -900,6 +1030,8 @@ export const createTaskRelation = <ThrowOnError extends boolean = false>(options
  * Delete a task relation
  */
 export const deleteTaskRelation = <ThrowOnError extends boolean = false>(options: Options<DeleteTaskRelationData, ThrowOnError>) => (options.client ?? client).delete<DeleteTaskRelationResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteTaskRelationData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteTaskRelationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task-relation/{id}',
     ...options
@@ -911,6 +1043,8 @@ export const deleteTaskRelation = <ThrowOnError extends boolean = false>(options
  * Get all external links for a task
  */
 export const getExternalLinksByTask = <ThrowOnError extends boolean = false>(options: Options<GetExternalLinksByTaskData, ThrowOnError>) => (options.client ?? client).get<GetExternalLinksByTaskResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetExternalLinksByTaskData.parseAsync(data),
+    responseValidator: async (data) => await zGetExternalLinksByTaskResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/external-link/task/{taskId}',
     ...options
@@ -922,6 +1056,7 @@ export const getExternalLinksByTask = <ThrowOnError extends boolean = false>(opt
  * Get all workflow rules for a project
  */
 export const getWorkflowRules = <ThrowOnError extends boolean = false>(options: Options<GetWorkflowRulesData, ThrowOnError>) => (options.client ?? client).get<GetWorkflowRulesResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetWorkflowRulesData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/workflow-rule/{projectId}',
     ...options
@@ -933,6 +1068,7 @@ export const getWorkflowRules = <ThrowOnError extends boolean = false>(options: 
  * Create or update a workflow rule
  */
 export const upsertWorkflowRule = <ThrowOnError extends boolean = false>(options: Options<UpsertWorkflowRuleData, ThrowOnError>) => (options.client ?? client).put<UpsertWorkflowRuleResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zUpsertWorkflowRuleData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/workflow-rule/{projectId}',
     ...options,
@@ -948,6 +1084,7 @@ export const upsertWorkflowRule = <ThrowOnError extends boolean = false>(options
  * Delete a workflow rule
  */
 export const deleteWorkflowRule = <ThrowOnError extends boolean = false>(options: Options<DeleteWorkflowRuleData, ThrowOnError>) => (options.client ?? client).delete<DeleteWorkflowRuleResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteWorkflowRuleData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/workflow-rule/{id}',
     ...options
@@ -959,6 +1096,8 @@ export const deleteWorkflowRule = <ThrowOnError extends boolean = false>(options
  * Get all pending invitations for the current user
  */
 export const getUserPendingInvitations = <ThrowOnError extends boolean = false>(options?: Options<GetUserPendingInvitationsData, ThrowOnError>) => (options?.client ?? client).get<GetUserPendingInvitationsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetUserPendingInvitationsData.parseAsync(data),
+    responseValidator: async (data) => await zGetUserPendingInvitationsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/invitation/pending',
     ...options
@@ -970,6 +1109,8 @@ export const getUserPendingInvitations = <ThrowOnError extends boolean = false>(
  * Get details of a specific invitation by ID
  */
 export const getInvitationDetails = <ThrowOnError extends boolean = false>(options: Options<GetInvitationDetailsData, ThrowOnError>) => (options.client ?? client).get<GetInvitationDetailsResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetInvitationDetailsData.parseAsync(data),
+    responseValidator: async (data) => await zGetInvitationDetailsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/invitation/{id}',
     ...options
@@ -981,6 +1122,8 @@ export const getInvitationDetails = <ThrowOnError extends boolean = false>(optio
  * Get all members of a workspace
  */
 export const getWorkspaceMembers = <ThrowOnError extends boolean = false>(options: Options<GetWorkspaceMembersData, ThrowOnError>) => (options.client ?? client).get<GetWorkspaceMembersResponses, unknown, ThrowOnError>({
+    requestValidator: async (data) => await zGetWorkspaceMembersData.parseAsync(data),
+    responseValidator: async (data) => await zGetWorkspaceMembersResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/workspace/{workspaceId}/members',
     ...options
@@ -992,6 +1135,8 @@ export const getWorkspaceMembers = <ThrowOnError extends boolean = false>(option
  * Create an organization
  */
 export const createOrganization = <ThrowOnError extends boolean = false>(options: Options<CreateOrganizationData, ThrowOnError>) => (options.client ?? client).post<CreateOrganizationResponses, CreateOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zCreateOrganizationData.parseAsync(data),
+    responseValidator: async (data) => await zCreateOrganizationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/create',
     ...options,
@@ -1007,6 +1152,8 @@ export const createOrganization = <ThrowOnError extends boolean = false>(options
  * Update an organization
  */
 export const updateOrganization = <ThrowOnError extends boolean = false>(options: Options<UpdateOrganizationData, ThrowOnError>) => (options.client ?? client).post<UpdateOrganizationResponses, UpdateOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateOrganizationData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateOrganizationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/update',
     ...options,
@@ -1022,6 +1169,8 @@ export const updateOrganization = <ThrowOnError extends boolean = false>(options
  * Delete an organization
  */
 export const deleteOrganization = <ThrowOnError extends boolean = false>(options: Options<DeleteOrganizationData, ThrowOnError>) => (options.client ?? client).post<DeleteOrganizationResponses, DeleteOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zDeleteOrganizationData.parseAsync(data),
+    responseValidator: async (data) => await zDeleteOrganizationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/delete',
     ...options,
@@ -1037,6 +1186,8 @@ export const deleteOrganization = <ThrowOnError extends boolean = false>(options
  * Set the active organization
  */
 export const setOrganizationActive = <ThrowOnError extends boolean = false>(options: Options<SetOrganizationActiveData, ThrowOnError>) => (options.client ?? client).post<SetOrganizationActiveResponses, SetOrganizationActiveErrors, ThrowOnError>({
+    requestValidator: async (data) => await zSetOrganizationActiveData.parseAsync(data),
+    responseValidator: async (data) => await zSetOrganizationActiveResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/set-active',
     ...options,
@@ -1052,6 +1203,8 @@ export const setOrganizationActive = <ThrowOnError extends boolean = false>(opti
  * Get the full organization
  */
 export const getOrganizationFullOrganization = <ThrowOnError extends boolean = false>(options?: Options<GetOrganizationFullOrganizationData, ThrowOnError>) => (options?.client ?? client).get<GetOrganizationFullOrganizationResponses, GetOrganizationFullOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zGetOrganizationFullOrganizationData.parseAsync(data),
+    responseValidator: async (data) => await zGetOrganizationFullOrganizationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/get-full-organization',
     ...options
@@ -1063,6 +1216,8 @@ export const getOrganizationFullOrganization = <ThrowOnError extends boolean = f
  * List all organizations
  */
 export const listOrganization = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationData, ThrowOnError>) => (options?.client ?? client).get<ListOrganizationResponses, ListOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationData.parseAsync(data),
+    responseValidator: async (data) => await zListOrganizationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list',
     ...options
@@ -1074,6 +1229,8 @@ export const listOrganization = <ThrowOnError extends boolean = false>(options?:
  * Create an invitation to an organization
  */
 export const inviteOrganizationMember = <ThrowOnError extends boolean = false>(options: Options<InviteOrganizationMemberData, ThrowOnError>) => (options.client ?? client).post<InviteOrganizationMemberResponses, InviteOrganizationMemberErrors, ThrowOnError>({
+    requestValidator: async (data) => await zInviteOrganizationMemberData.parseAsync(data),
+    responseValidator: async (data) => await zInviteOrganizationMemberResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/invite-member',
     ...options,
@@ -1087,6 +1244,7 @@ export const inviteOrganizationMember = <ThrowOnError extends boolean = false>(o
  * Cancel Organization Invitation
  */
 export const cancelOrganizationInvitation = <ThrowOnError extends boolean = false>(options: Options<CancelOrganizationInvitationData, ThrowOnError>) => (options.client ?? client).post<unknown, CancelOrganizationInvitationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zCancelOrganizationInvitationData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/cancel-invitation',
     ...options,
@@ -1102,6 +1260,8 @@ export const cancelOrganizationInvitation = <ThrowOnError extends boolean = fals
  * Accept an invitation to an organization
  */
 export const acceptOrganizationInvitation = <ThrowOnError extends boolean = false>(options: Options<AcceptOrganizationInvitationData, ThrowOnError>) => (options.client ?? client).post<AcceptOrganizationInvitationResponses, AcceptOrganizationInvitationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zAcceptOrganizationInvitationData.parseAsync(data),
+    responseValidator: async (data) => await zAcceptOrganizationInvitationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/accept-invitation',
     ...options,
@@ -1117,6 +1277,8 @@ export const acceptOrganizationInvitation = <ThrowOnError extends boolean = fals
  * Get an invitation by ID
  */
 export const getOrganizationInvitation = <ThrowOnError extends boolean = false>(options?: Options<GetOrganizationInvitationData, ThrowOnError>) => (options?.client ?? client).get<GetOrganizationInvitationResponses, GetOrganizationInvitationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zGetOrganizationInvitationData.parseAsync(data),
+    responseValidator: async (data) => await zGetOrganizationInvitationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/get-invitation',
     ...options
@@ -1128,6 +1290,8 @@ export const getOrganizationInvitation = <ThrowOnError extends boolean = false>(
  * Reject an invitation to an organization
  */
 export const rejectOrganizationInvitation = <ThrowOnError extends boolean = false>(options: Options<RejectOrganizationInvitationData, ThrowOnError>) => (options.client ?? client).post<RejectOrganizationInvitationResponses, RejectOrganizationInvitationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zRejectOrganizationInvitationData.parseAsync(data),
+    responseValidator: async (data) => await zRejectOrganizationInvitationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/reject-invitation',
     ...options,
@@ -1141,6 +1305,7 @@ export const rejectOrganizationInvitation = <ThrowOnError extends boolean = fals
  * List Organization Invitations
  */
 export const listOrganizationInvitations = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationInvitationsData, ThrowOnError>) => (options?.client ?? client).get<unknown, ListOrganizationInvitationsErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationInvitationsData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-invitations',
     ...options
@@ -1152,6 +1317,8 @@ export const listOrganizationInvitations = <ThrowOnError extends boolean = false
  * Get the member details of the active organization
  */
 export const getOrganizationActiveMember = <ThrowOnError extends boolean = false>(options?: Options<GetOrganizationActiveMemberData, ThrowOnError>) => (options?.client ?? client).get<GetOrganizationActiveMemberResponses, GetOrganizationActiveMemberErrors, ThrowOnError>({
+    requestValidator: async (data) => await zGetOrganizationActiveMemberData.parseAsync(data),
+    responseValidator: async (data) => await zGetOrganizationActiveMemberResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/get-active-member',
     ...options
@@ -1161,6 +1328,7 @@ export const getOrganizationActiveMember = <ThrowOnError extends boolean = false
  * Check Organization Slug
  */
 export const checkOrganizationSlug = <ThrowOnError extends boolean = false>(options: Options<CheckOrganizationSlugData, ThrowOnError>) => (options.client ?? client).post<unknown, CheckOrganizationSlugErrors, ThrowOnError>({
+    requestValidator: async (data) => await zCheckOrganizationSlugData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/check-slug',
     ...options,
@@ -1176,6 +1344,8 @@ export const checkOrganizationSlug = <ThrowOnError extends boolean = false>(opti
  * Remove a member from an organization
  */
 export const removeOrganizationMember = <ThrowOnError extends boolean = false>(options: Options<RemoveOrganizationMemberData, ThrowOnError>) => (options.client ?? client).post<RemoveOrganizationMemberResponses, RemoveOrganizationMemberErrors, ThrowOnError>({
+    requestValidator: async (data) => await zRemoveOrganizationMemberData.parseAsync(data),
+    responseValidator: async (data) => await zRemoveOrganizationMemberResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/remove-member',
     ...options,
@@ -1191,6 +1361,8 @@ export const removeOrganizationMember = <ThrowOnError extends boolean = false>(o
  * Update the role of a member in an organization
  */
 export const updateOrganizationMemberRole = <ThrowOnError extends boolean = false>(options: Options<UpdateOrganizationMemberRoleData, ThrowOnError>) => (options.client ?? client).post<UpdateOrganizationMemberRoleResponses, UpdateOrganizationMemberRoleErrors, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateOrganizationMemberRoleData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateOrganizationMemberRoleResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/update-member-role',
     ...options,
@@ -1204,6 +1376,7 @@ export const updateOrganizationMemberRole = <ThrowOnError extends boolean = fals
  * Leave Organization
  */
 export const leaveOrganization = <ThrowOnError extends boolean = false>(options: Options<LeaveOrganizationData, ThrowOnError>) => (options.client ?? client).post<unknown, LeaveOrganizationErrors, ThrowOnError>({
+    requestValidator: async (data) => await zLeaveOrganizationData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/leave',
     ...options,
@@ -1219,6 +1392,8 @@ export const leaveOrganization = <ThrowOnError extends boolean = false>(options:
  * List all invitations a user has received
  */
 export const listOrganizationUserInvitations = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationUserInvitationsData, ThrowOnError>) => (options?.client ?? client).get<ListOrganizationUserInvitationsResponses, ListOrganizationUserInvitationsErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationUserInvitationsData.parseAsync(data),
+    responseValidator: async (data) => await zListOrganizationUserInvitationsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-user-invitations',
     ...options
@@ -1228,6 +1403,7 @@ export const listOrganizationUserInvitations = <ThrowOnError extends boolean = f
  * List Organization Members
  */
 export const listOrganizationMembers = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationMembersData, ThrowOnError>) => (options?.client ?? client).get<unknown, ListOrganizationMembersErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationMembersData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-members',
     ...options
@@ -1237,6 +1413,7 @@ export const listOrganizationMembers = <ThrowOnError extends boolean = false>(op
  * Get Organization Active Member Role
  */
 export const getOrganizationActiveMemberRole = <ThrowOnError extends boolean = false>(options?: Options<GetOrganizationActiveMemberRoleData, ThrowOnError>) => (options?.client ?? client).get<unknown, GetOrganizationActiveMemberRoleErrors, ThrowOnError>({
+    requestValidator: async (data) => await zGetOrganizationActiveMemberRoleData.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/get-active-member-role',
     ...options
@@ -1248,6 +1425,8 @@ export const getOrganizationActiveMemberRole = <ThrowOnError extends boolean = f
  * Create a new team within an organization
  */
 export const createOrganizationTeam = <ThrowOnError extends boolean = false>(options: Options<CreateOrganizationTeamData, ThrowOnError>) => (options.client ?? client).post<CreateOrganizationTeamResponses, CreateOrganizationTeamErrors, ThrowOnError>({
+    requestValidator: async (data) => await zCreateOrganizationTeamData.parseAsync(data),
+    responseValidator: async (data) => await zCreateOrganizationTeamResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/create-team',
     ...options,
@@ -1263,6 +1442,8 @@ export const createOrganizationTeam = <ThrowOnError extends boolean = false>(opt
  * List all teams in an organization
  */
 export const listOrganizationTeams = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationTeamsData, ThrowOnError>) => (options?.client ?? client).get<ListOrganizationTeamsResponses, ListOrganizationTeamsErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationTeamsData.parseAsync(data),
+    responseValidator: async (data) => await zListOrganizationTeamsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-teams',
     ...options
@@ -1274,6 +1455,8 @@ export const listOrganizationTeams = <ThrowOnError extends boolean = false>(opti
  * Remove a team from an organization
  */
 export const removeOrganizationTeam = <ThrowOnError extends boolean = false>(options: Options<RemoveOrganizationTeamData, ThrowOnError>) => (options.client ?? client).post<RemoveOrganizationTeamResponses, RemoveOrganizationTeamErrors, ThrowOnError>({
+    requestValidator: async (data) => await zRemoveOrganizationTeamData.parseAsync(data),
+    responseValidator: async (data) => await zRemoveOrganizationTeamResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/remove-team',
     ...options,
@@ -1289,6 +1472,8 @@ export const removeOrganizationTeam = <ThrowOnError extends boolean = false>(opt
  * Update an existing team in an organization
  */
 export const updateOrganizationTeam = <ThrowOnError extends boolean = false>(options: Options<UpdateOrganizationTeamData, ThrowOnError>) => (options.client ?? client).post<UpdateOrganizationTeamResponses, UpdateOrganizationTeamErrors, ThrowOnError>({
+    requestValidator: async (data) => await zUpdateOrganizationTeamData.parseAsync(data),
+    responseValidator: async (data) => await zUpdateOrganizationTeamResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/update-team',
     ...options,
@@ -1304,6 +1489,8 @@ export const updateOrganizationTeam = <ThrowOnError extends boolean = false>(opt
  * Set the active team
  */
 export const setOrganizationActiveTeam = <ThrowOnError extends boolean = false>(options: Options<SetOrganizationActiveTeamData, ThrowOnError>) => (options.client ?? client).post<SetOrganizationActiveTeamResponses, SetOrganizationActiveTeamErrors, ThrowOnError>({
+    requestValidator: async (data) => await zSetOrganizationActiveTeamData.parseAsync(data),
+    responseValidator: async (data) => await zSetOrganizationActiveTeamResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/set-active-team',
     ...options,
@@ -1319,6 +1506,8 @@ export const setOrganizationActiveTeam = <ThrowOnError extends boolean = false>(
  * List all teams that the current user is a part of.
  */
 export const listOrganizationUserTeams = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationUserTeamsData, ThrowOnError>) => (options?.client ?? client).get<ListOrganizationUserTeamsResponses, ListOrganizationUserTeamsErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationUserTeamsData.parseAsync(data),
+    responseValidator: async (data) => await zListOrganizationUserTeamsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-user-teams',
     ...options
@@ -1330,6 +1519,8 @@ export const listOrganizationUserTeams = <ThrowOnError extends boolean = false>(
  * List the members of the given team.
  */
 export const listOrganizationTeamMembers = <ThrowOnError extends boolean = false>(options?: Options<ListOrganizationTeamMembersData, ThrowOnError>) => (options?.client ?? client).get<ListOrganizationTeamMembersResponses, ListOrganizationTeamMembersErrors, ThrowOnError>({
+    requestValidator: async (data) => await zListOrganizationTeamMembersData.parseAsync(data),
+    responseValidator: async (data) => await zListOrganizationTeamMembersResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/list-team-members',
     ...options
@@ -1341,6 +1532,8 @@ export const listOrganizationTeamMembers = <ThrowOnError extends boolean = false
  * The newly created member
  */
 export const addOrganizationTeamMember = <ThrowOnError extends boolean = false>(options: Options<AddOrganizationTeamMemberData, ThrowOnError>) => (options.client ?? client).post<AddOrganizationTeamMemberResponses, AddOrganizationTeamMemberErrors, ThrowOnError>({
+    requestValidator: async (data) => await zAddOrganizationTeamMemberData.parseAsync(data),
+    responseValidator: async (data) => await zAddOrganizationTeamMemberResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/add-team-member',
     ...options,
@@ -1356,6 +1549,8 @@ export const addOrganizationTeamMember = <ThrowOnError extends boolean = false>(
  * Remove a member from a team
  */
 export const removeOrganizationTeamMember = <ThrowOnError extends boolean = false>(options: Options<RemoveOrganizationTeamMemberData, ThrowOnError>) => (options.client ?? client).post<RemoveOrganizationTeamMemberResponses, RemoveOrganizationTeamMemberErrors, ThrowOnError>({
+    requestValidator: async (data) => await zRemoveOrganizationTeamMemberData.parseAsync(data),
+    responseValidator: async (data) => await zRemoveOrganizationTeamMemberResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/remove-team-member',
     ...options,
@@ -1371,6 +1566,8 @@ export const removeOrganizationTeamMember = <ThrowOnError extends boolean = fals
  * Check if the user has permission
  */
 export const hasOrganizationPermission = <ThrowOnError extends boolean = false>(options?: Options<HasOrganizationPermissionData, ThrowOnError>) => (options?.client ?? client).post<HasOrganizationPermissionResponses, HasOrganizationPermissionErrors, ThrowOnError>({
+    requestValidator: async (data) => await zHasOrganizationPermissionData.parseAsync(data),
+    responseValidator: async (data) => await zHasOrganizationPermissionResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/auth/organization/has-permission',
     ...options,

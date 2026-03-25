@@ -4,7 +4,6 @@ import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 
 import Footer from '../components/Footer'
 import Header from '../components/Header'
-import StoreDevtools from '../lib/demo-store-devtools'
 
 import appCss from '../styles.css?url'
 
@@ -54,7 +53,6 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 							name: 'Tanstack Router',
 							render: <TanStackRouterDevtoolsPanel />,
 						},
-						StoreDevtools,
 					]}
 				/>
 				<Scripts />

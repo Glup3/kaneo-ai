@@ -2175,7 +2175,7 @@ export const zUpdateOrganizationTeamData = z.object({
     body: z.object({
         teamId: z.string(),
         data: z.object({
-            id: z.string().nullish().default('glXXU6BZtZ9XT2xE1i7GMo8mPdicsJHD'),
+            id: z.string().nullish().default('iR3g4eY69oFV0mQf6o2AzZkd73GEA4ov'),
             name: z.string().nullish(),
             organizationId: z.string().nullish(),
             createdAt: z.string().nullish(),
