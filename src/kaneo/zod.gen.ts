@@ -20,20 +20,6 @@ export const zTeam = z.object({
     updatedAt: z.iso.datetime().optional()
 });
 
-export const zGetSessionData = z.object({
-    body: z.never().optional(),
-    path: z.never().optional(),
-    query: z.never().optional()
-});
-
-export const zGetAssetData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
 export const zGetConfigData = z.object({
     body: z.never().optional(),
     path: z.never().optional(),
@@ -45,7 +31,6 @@ export const zGetConfigData = z.object({
  */
 export const zGetConfigResponse = z.object({
     disableRegistration: z.boolean().nullable(),
-    disablePasswordRegistration: z.boolean().nullable(),
     isDemoMode: z.boolean(),
     hasSmtp: z.boolean(),
     hasGithubSignIn: z.boolean().nullable(),
@@ -59,8 +44,7 @@ export const zListProjectsData = z.object({
     body: z.never().optional(),
     path: z.never().optional(),
     query: z.object({
-        workspaceId: z.string(),
-        includeArchived: z.string().optional()
+        workspaceId: z.string()
     })
 });
 
@@ -75,8 +59,7 @@ export const zListProjectsResponse = z.array(z.object({
     name: z.string(),
     description: z.string().nullable(),
     createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
+    isPublic: z.boolean().nullable()
 }));
 
 export const zCreateProjectData = z.object({
@@ -85,7 +68,7 @@ export const zCreateProjectData = z.object({
         workspaceId: z.string(),
         icon: z.string(),
         slug: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -101,8 +84,7 @@ export const zCreateProjectResponse = z.object({
     name: z.string(),
     description: z.string().nullable(),
     createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
+    isPublic: z.boolean().nullable()
 });
 
 export const zDeleteProjectData = z.object({
@@ -124,8 +106,7 @@ export const zDeleteProjectResponse = z.object({
     name: z.string(),
     description: z.string().nullable(),
     createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
+    isPublic: z.boolean().nullable()
 });
 
 export const zGetProjectData = z.object({
@@ -133,7 +114,9 @@ export const zGetProjectData = z.object({
     path: z.object({
         id: z.string()
     }),
-    query: z.never().optional()
+    query: z.object({
+        workspaceId: z.string()
+    })
 });
 
 /**
@@ -147,8 +130,7 @@ export const zGetProjectResponse = z.object({
     name: z.string(),
     description: z.string().nullable(),
     createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
+    isPublic: z.boolean().nullable()
 });
 
 export const zUpdateProjectData = z.object({
@@ -158,7 +140,7 @@ export const zUpdateProjectData = z.object({
         slug: z.string(),
         description: z.string(),
         isPublic: z.boolean()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -176,54 +158,7 @@ export const zUpdateProjectResponse = z.object({
     name: z.string(),
     description: z.string().nullable(),
     createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
-});
-
-export const zArchiveProjectData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Project archived successfully
- */
-export const zArchiveProjectResponse = z.object({
-    id: z.string(),
-    workspaceId: z.string(),
-    slug: z.string(),
-    icon: z.string().nullable(),
-    name: z.string(),
-    description: z.string().nullable(),
-    createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
-});
-
-export const zUnarchiveProjectData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Project unarchived successfully
- */
-export const zUnarchiveProjectResponse = z.object({
-    id: z.string(),
-    workspaceId: z.string(),
-    slug: z.string(),
-    icon: z.string().nullable(),
-    name: z.string(),
-    description: z.string().nullable(),
-    createdAt: z.unknown(),
-    isPublic: z.boolean().nullable(),
-    archivedAt: z.unknown()
+    isPublic: z.boolean().nullable()
 });
 
 export const zListTasksData = z.object({
@@ -231,50 +166,7 @@ export const zListTasksData = z.object({
     path: z.object({
         projectId: z.string()
     }),
-    query: z.object({
-        status: z.string().optional(),
-        priority: z.string().optional(),
-        assigneeId: z.string().optional(),
-        page: z.string().optional(),
-        limit: z.string().optional(),
-        sortBy: z.enum([
-            'createdAt',
-            'priority',
-            'dueDate',
-            'position',
-            'title',
-            'number'
-        ]).optional(),
-        sortOrder: z.enum(['asc', 'desc']).optional(),
-        dueBefore: z.string().optional(),
-        dueAfter: z.string().optional()
-    }).optional()
-});
-
-export const zBulkUpdateTasksData = z.object({
-    body: z.object({
-        taskIds: z.array(z.string()).min(1),
-        operation: z.enum([
-            'updateStatus',
-            'updatePriority',
-            'updateAssignee',
-            'delete',
-            'addLabel',
-            'removeLabel',
-            'updateDueDate'
-        ]),
-        value: z.string().nullish()
-    }),
-    path: z.never().optional(),
     query: z.never().optional()
-});
-
-/**
- * Bulk operation completed successfully
- */
-export const zBulkUpdateTasksResponse = z.object({
-    success: z.boolean(),
-    updatedCount: z.number()
 });
 
 export const zCreateTaskData = z.object({
@@ -285,7 +177,7 @@ export const zCreateTaskData = z.object({
         priority: z.string(),
         status: z.string(),
         userId: z.string().optional()
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -387,7 +279,7 @@ export const zUpdateTaskData = z.object({
         projectId: z.string(),
         position: z.number(),
         userId: z.string().optional()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -435,7 +327,7 @@ export const zImportTasksData = z.object({
             dueDate: z.string().optional(),
             userId: z.string().nullish()
         }))
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -445,7 +337,7 @@ export const zImportTasksData = z.object({
 export const zUpdateTaskStatusData = z.object({
     body: z.object({
         status: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -478,7 +370,7 @@ export const zUpdateTaskStatusResponse = z.object({
 export const zUpdateTaskPriorityData = z.object({
     body: z.object({
         priority: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -511,7 +403,7 @@ export const zUpdateTaskPriorityResponse = z.object({
 export const zUpdateTaskAssigneeData = z.object({
     body: z.object({
         userId: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -544,7 +436,7 @@ export const zUpdateTaskAssigneeResponse = z.object({
 export const zUpdateTaskDueDateData = z.object({
     body: z.object({
         dueDate: z.string().optional()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -577,7 +469,7 @@ export const zUpdateTaskDueDateResponse = z.object({
 export const zUpdateTaskTitleData = z.object({
     body: z.object({
         title: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -607,37 +499,10 @@ export const zUpdateTaskTitleResponse = z.object({
     createdAt: z.unknown()
 });
 
-export const zCreateTaskImageUploadData = z.object({
-    body: z.object({
-        filename: z.string(),
-        contentType: z.string(),
-        size: z.number(),
-        surface: z.enum(['description', 'comment'])
-    }),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-export const zFinalizeTaskImageUploadData = z.object({
-    body: z.object({
-        key: z.string(),
-        filename: z.string(),
-        contentType: z.string(),
-        size: z.number(),
-        surface: z.enum(['description', 'comment'])
-    }),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
 export const zUpdateTaskDescriptionData = z.object({
     body: z.object({
         description: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -681,7 +546,7 @@ export const zCreateColumnData = z.object({
         icon: z.string().optional(),
         color: z.string().optional(),
         isFinal: z.boolean().optional()
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -694,7 +559,7 @@ export const zReorderColumnsData = z.object({
             id: z.string(),
             position: z.number()
         }))
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -715,7 +580,7 @@ export const zUpdateColumnData = z.object({
         icon: z.string().nullish(),
         color: z.string().nullish(),
         isFinal: z.boolean().optional()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -763,7 +628,7 @@ export const zCreateActivityData = z.object({
         userId: z.string(),
         message: z.string(),
         type: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -798,7 +663,7 @@ export const zCreateActivityResponse = z.object({
 export const zDeleteCommentData = z.object({
     body: z.object({
         activityId: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -834,7 +699,7 @@ export const zCreateCommentData = z.object({
     body: z.object({
         taskId: z.string(),
         comment: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -870,7 +735,7 @@ export const zUpdateCommentData = z.object({
     body: z.object({
         activityId: z.string(),
         comment: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -900,106 +765,6 @@ export const zUpdateCommentResponse = z.object({
     externalUserAvatar: z.string().nullable(),
     externalSource: z.string().nullable(),
     externalUrl: z.string().nullable()
-});
-
-export const zGetTaskCommentsData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        taskId: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * List of comments for the task
- */
-export const zGetTaskCommentsResponse = z.array(z.object({
-    id: z.string(),
-    taskId: z.string(),
-    userId: z.string(),
-    content: z.string(),
-    createdAt: z.unknown(),
-    updatedAt: z.unknown(),
-    user: z.object({
-        name: z.string(),
-        image: z.string().nullable()
-    }).optional()
-}));
-
-export const zCreateTaskCommentData = z.object({
-    body: z.object({
-        content: z.string().min(1)
-    }),
-    path: z.object({
-        taskId: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Comment created successfully
- */
-export const zCreateTaskCommentResponse = z.object({
-    id: z.string(),
-    taskId: z.string(),
-    userId: z.string(),
-    content: z.string(),
-    createdAt: z.unknown(),
-    updatedAt: z.unknown(),
-    user: z.object({
-        name: z.string(),
-        image: z.string().nullable()
-    }).optional()
-});
-
-export const zDeleteTaskCommentData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Comment deleted successfully
- */
-export const zDeleteTaskCommentResponse = z.object({
-    id: z.string(),
-    taskId: z.string(),
-    userId: z.string(),
-    content: z.string(),
-    createdAt: z.unknown(),
-    updatedAt: z.unknown(),
-    user: z.object({
-        name: z.string(),
-        image: z.string().nullable()
-    }).optional()
-});
-
-export const zUpdateTaskCommentData = z.object({
-    body: z.object({
-        content: z.string().min(1)
-    }),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Comment updated successfully
- */
-export const zUpdateTaskCommentResponse = z.object({
-    id: z.string(),
-    taskId: z.string(),
-    userId: z.string(),
-    content: z.string(),
-    createdAt: z.unknown(),
-    updatedAt: z.unknown(),
-    user: z.object({
-        name: z.string(),
-        image: z.string().nullable()
-    }).optional()
 });
 
 export const zGetTaskTimeEntriesData = z.object({
@@ -1051,7 +816,7 @@ export const zUpdateTimeEntryData = z.object({
         startTime: z.string(),
         endTime: z.string().optional(),
         description: z.string().optional()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -1078,7 +843,7 @@ export const zCreateTimeEntryData = z.object({
         startTime: z.string(),
         endTime: z.string().optional(),
         description: z.string().optional()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -1143,7 +908,7 @@ export const zCreateLabelData = z.object({
         color: z.string(),
         workspaceId: z.string(),
         taskId: z.string().optional()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -1204,7 +969,7 @@ export const zUpdateLabelData = z.object({
     body: z.object({
         name: z.string(),
         color: z.string()
-    }),
+    }).optional(),
     path: z.object({
         id: z.string()
     }),
@@ -1215,48 +980,6 @@ export const zUpdateLabelData = z.object({
  * Label updated successfully
  */
 export const zUpdateLabelResponse = z.object({
-    id: z.string(),
-    name: z.string(),
-    color: z.string(),
-    createdAt: z.unknown(),
-    taskId: z.string().nullable(),
-    workspaceId: z.string().nullable()
-});
-
-export const zDetachLabelFromTaskData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Label detached from task successfully
- */
-export const zDetachLabelFromTaskResponse = z.object({
-    id: z.string(),
-    name: z.string(),
-    color: z.string(),
-    createdAt: z.unknown(),
-    taskId: z.string().nullable(),
-    workspaceId: z.string().nullable()
-});
-
-export const zAttachLabelToTaskData = z.object({
-    body: z.object({
-        taskId: z.string()
-    }),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Label attached to task successfully
- */
-export const zAttachLabelToTaskResponse = z.object({
     id: z.string(),
     name: z.string(),
     color: z.string(),
@@ -1301,7 +1024,7 @@ export const zCreateNotificationData = z.object({
         type: z.string(),
         relatedEntityId: z.string().optional(),
         relatedEntityType: z.string().optional()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -1437,8 +1160,7 @@ export const zGlobalSearchResponse = z.object({
         name: z.string(),
         description: z.string().nullable(),
         createdAt: z.unknown(),
-        isPublic: z.boolean().nullable(),
-        archivedAt: z.unknown()
+        isPublic: z.boolean().nullable()
     })).optional(),
     workspaces: z.array(z.object({
         id: z.string(),
@@ -1534,7 +1256,7 @@ export const zVerifyGitHubInstallationData = z.object({
     body: z.object({
         repositoryOwner: z.string().min(1),
         repositoryName: z.string().min(1)
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -1594,7 +1316,7 @@ export const zGetGitHubIntegrationResponse = z.object({
 export const zUpdateGitHubIntegrationData = z.object({
     body: z.object({
         isActive: z.boolean().optional()
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -1619,7 +1341,7 @@ export const zCreateGitHubIntegrationData = z.object({
     body: z.object({
         repositoryOwner: z.string().min(1),
         repositoryName: z.string().min(1)
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -1643,7 +1365,7 @@ export const zCreateGitHubIntegrationResponse = z.object({
 export const zImportGitHubIssuesData = z.object({
     body: z.object({
         projectId: z.string()
-    }),
+    }).optional(),
     path: z.never().optional(),
     query: z.never().optional()
 });
@@ -1655,58 +1377,6 @@ export const zImportGitHubIssuesResponse = z.object({
     imported: z.number(),
     skipped: z.number(),
     errors: z.array(z.string()).optional()
-});
-
-export const zGetTaskRelationsData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        taskId: z.string()
-    }),
-    query: z.never().optional()
-});
-
-export const zCreateTaskRelationData = z.object({
-    body: z.object({
-        sourceTaskId: z.string(),
-        targetTaskId: z.string(),
-        relationType: z.enum([
-            'subtask',
-            'blocks',
-            'related'
-        ])
-    }),
-    path: z.never().optional(),
-    query: z.never().optional()
-});
-
-/**
- * Task relation created successfully
- */
-export const zCreateTaskRelationResponse = z.object({
-    id: z.string(),
-    sourceTaskId: z.string(),
-    targetTaskId: z.string(),
-    relationType: z.string(),
-    createdAt: z.unknown()
-});
-
-export const zDeleteTaskRelationData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        id: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * Task relation deleted successfully
- */
-export const zDeleteTaskRelationResponse = z.object({
-    id: z.string(),
-    sourceTaskId: z.string(),
-    targetTaskId: z.string(),
-    relationType: z.string(),
-    createdAt: z.unknown()
 });
 
 export const zGetExternalLinksByTaskData = z.object({
@@ -1746,7 +1416,7 @@ export const zUpsertWorkflowRuleData = z.object({
         integrationType: z.string(),
         eventType: z.string(),
         columnId: z.string()
-    }),
+    }).optional(),
     path: z.object({
         projectId: z.string()
     }),
@@ -1805,25 +1475,6 @@ export const zGetInvitationDetailsResponse = z.object({
     }).optional(),
     error: z.string().optional()
 });
-
-export const zGetWorkspaceMembersData = z.object({
-    body: z.never().optional(),
-    path: z.object({
-        workspaceId: z.string()
-    }),
-    query: z.never().optional()
-});
-
-/**
- * List of workspace members
- */
-export const zGetWorkspaceMembersResponse = z.array(z.object({
-    id: z.string(),
-    name: z.string(),
-    email: z.string(),
-    image: z.string().nullable(),
-    role: z.string()
-}));
 
 export const zCreateOrganizationData = z.object({
     body: z.object({
@@ -2175,7 +1826,7 @@ export const zUpdateOrganizationTeamData = z.object({
     body: z.object({
         teamId: z.string(),
         data: z.object({
-            id: z.string().nullish().default('iR3g4eY69oFV0mQf6o2AzZkd73GEA4ov'),
+            id: z.string().nullish().default('5uR6IdA1gf0l2oZj4KPyxD6zIhSjGJF0'),
             name: z.string().nullish(),
             organizationId: z.string().nullish(),
             createdAt: z.string().nullish(),
@@ -2240,8 +1891,7 @@ export const zListOrganizationTeamMembersResponse = z.array(z.object({
 export const zAddOrganizationTeamMemberData = z.object({
     body: z.object({
         teamId: z.string(),
-        userId: z.string(),
-        organizationId: z.string().nullish()
+        userId: z.string()
     }),
     path: z.never().optional(),
     query: z.never().optional()
@@ -2260,8 +1910,7 @@ export const zAddOrganizationTeamMemberResponse = z.object({
 export const zRemoveOrganizationTeamMemberData = z.object({
     body: z.object({
         teamId: z.string(),
-        userId: z.string(),
-        organizationId: z.string().nullish()
+        userId: z.string()
     }),
     path: z.never().optional(),
     query: z.never().optional()

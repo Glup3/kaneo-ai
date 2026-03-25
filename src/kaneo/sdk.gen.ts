@@ -2,8 +2,8 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { AcceptOrganizationInvitationData, AcceptOrganizationInvitationErrors, AcceptOrganizationInvitationResponses, AddOrganizationTeamMemberData, AddOrganizationTeamMemberErrors, AddOrganizationTeamMemberResponses, ArchiveProjectData, ArchiveProjectResponses, AttachLabelToTaskData, AttachLabelToTaskResponses, BulkUpdateTasksData, BulkUpdateTasksResponses, CancelOrganizationInvitationData, CancelOrganizationInvitationErrors, CheckOrganizationSlugData, CheckOrganizationSlugErrors, ClearAllNotificationsData, ClearAllNotificationsResponses, CreateActivityData, CreateActivityResponses, CreateColumnData, CreateColumnResponses, CreateCommentData, CreateCommentResponses, CreateGitHubIntegrationData, CreateGitHubIntegrationResponses, CreateLabelData, CreateLabelResponses, CreateNotificationData, CreateNotificationResponses, CreateOrganizationData, CreateOrganizationErrors, CreateOrganizationResponses, CreateOrganizationTeamData, CreateOrganizationTeamErrors, CreateOrganizationTeamResponses, CreateProjectData, CreateProjectResponses, CreateTaskCommentData, CreateTaskCommentResponses, CreateTaskData, CreateTaskImageUploadData, CreateTaskImageUploadResponses, CreateTaskRelationData, CreateTaskRelationResponses, CreateTaskResponses, CreateTimeEntryData, CreateTimeEntryResponses, DeleteColumnData, DeleteColumnResponses, DeleteCommentData, DeleteCommentResponses, DeleteGitHubIntegrationData, DeleteGitHubIntegrationResponses, DeleteLabelData, DeleteLabelResponses, DeleteOrganizationData, DeleteOrganizationErrors, DeleteOrganizationResponses, DeleteProjectData, DeleteProjectResponses, DeleteTaskCommentData, DeleteTaskCommentResponses, DeleteTaskData, DeleteTaskRelationData, DeleteTaskRelationResponses, DeleteTaskResponses, DeleteWorkflowRuleData, DeleteWorkflowRuleResponses, DetachLabelFromTaskData, DetachLabelFromTaskResponses, ExportTasksData, ExportTasksResponses, FinalizeTaskImageUploadData, FinalizeTaskImageUploadResponses, GetActivitiesData, GetActivitiesResponses, GetAssetData, GetAssetResponses, GetColumnsData, GetColumnsResponses, GetConfigData, GetConfigResponses, GetExternalLinksByTaskData, GetExternalLinksByTaskResponses, GetGitHubAppInfoData, GetGitHubAppInfoResponses, GetGitHubIntegrationData, GetGitHubIntegrationResponses, GetInvitationDetailsData, GetInvitationDetailsResponses, GetLabelData, GetLabelResponses, GetOrganizationActiveMemberData, GetOrganizationActiveMemberErrors, GetOrganizationActiveMemberResponses, GetOrganizationActiveMemberRoleData, GetOrganizationActiveMemberRoleErrors, GetOrganizationFullOrganizationData, GetOrganizationFullOrganizationErrors, GetOrganizationFullOrganizationResponses, GetOrganizationInvitationData, GetOrganizationInvitationErrors, GetOrganizationInvitationResponses, GetProjectData, GetProjectResponses, GetSessionData, GetSessionResponses, GetTaskCommentsData, GetTaskCommentsResponses, GetTaskData, GetTaskLabelsData, GetTaskLabelsResponses, GetTaskRelationsData, GetTaskRelationsResponses, GetTaskResponses, GetTaskTimeEntriesData, GetTaskTimeEntriesResponses, GetTimeEntryData, GetTimeEntryResponses, GetUserPendingInvitationsData, GetUserPendingInvitationsResponses, GetWorkflowRulesData, GetWorkflowRulesResponses, GetWorkspaceLabelsData, GetWorkspaceLabelsResponses, GetWorkspaceMembersData, GetWorkspaceMembersResponses, GlobalSearchData, GlobalSearchResponses, HasOrganizationPermissionData, HasOrganizationPermissionErrors, HasOrganizationPermissionResponses, ImportGitHubIssuesData, ImportGitHubIssuesResponses, ImportTasksData, ImportTasksResponses, InviteOrganizationMemberData, InviteOrganizationMemberErrors, InviteOrganizationMemberResponses, LeaveOrganizationData, LeaveOrganizationErrors, ListGitHubRepositoriesData, ListGitHubRepositoriesResponses, ListNotificationsData, ListNotificationsResponses, ListOrganizationData, ListOrganizationErrors, ListOrganizationInvitationsData, ListOrganizationInvitationsErrors, ListOrganizationMembersData, ListOrganizationMembersErrors, ListOrganizationResponses, ListOrganizationTeamMembersData, ListOrganizationTeamMembersErrors, ListOrganizationTeamMembersResponses, ListOrganizationTeamsData, ListOrganizationTeamsErrors, ListOrganizationTeamsResponses, ListOrganizationUserInvitationsData, ListOrganizationUserInvitationsErrors, ListOrganizationUserInvitationsResponses, ListOrganizationUserTeamsData, ListOrganizationUserTeamsErrors, ListOrganizationUserTeamsResponses, ListProjectsData, ListProjectsResponses, ListTasksData, ListTasksResponses, MarkAllNotificationsAsReadData, MarkAllNotificationsAsReadResponses, MarkNotificationAsReadData, MarkNotificationAsReadResponses, RejectOrganizationInvitationData, RejectOrganizationInvitationErrors, RejectOrganizationInvitationResponses, RemoveOrganizationMemberData, RemoveOrganizationMemberErrors, RemoveOrganizationMemberResponses, RemoveOrganizationTeamData, RemoveOrganizationTeamErrors, RemoveOrganizationTeamMemberData, RemoveOrganizationTeamMemberErrors, RemoveOrganizationTeamMemberResponses, RemoveOrganizationTeamResponses, ReorderColumnsData, ReorderColumnsResponses, SetOrganizationActiveData, SetOrganizationActiveErrors, SetOrganizationActiveResponses, SetOrganizationActiveTeamData, SetOrganizationActiveTeamErrors, SetOrganizationActiveTeamResponses, UnarchiveProjectData, UnarchiveProjectResponses, UpdateColumnData, UpdateColumnResponses, UpdateCommentData, UpdateCommentResponses, UpdateGitHubIntegrationData, UpdateGitHubIntegrationErrors, UpdateGitHubIntegrationResponses, UpdateLabelData, UpdateLabelResponses, UpdateOrganizationData, UpdateOrganizationErrors, UpdateOrganizationMemberRoleData, UpdateOrganizationMemberRoleErrors, UpdateOrganizationMemberRoleResponses, UpdateOrganizationResponses, UpdateOrganizationTeamData, UpdateOrganizationTeamErrors, UpdateOrganizationTeamResponses, UpdateProjectData, UpdateProjectResponses, UpdateTaskAssigneeData, UpdateTaskAssigneeResponses, UpdateTaskCommentData, UpdateTaskCommentResponses, UpdateTaskData, UpdateTaskDescriptionData, UpdateTaskDescriptionResponses, UpdateTaskDueDateData, UpdateTaskDueDateResponses, UpdateTaskPriorityData, UpdateTaskPriorityResponses, UpdateTaskResponses, UpdateTaskStatusData, UpdateTaskStatusResponses, UpdateTaskTitleData, UpdateTaskTitleResponses, UpdateTimeEntryData, UpdateTimeEntryResponses, UpsertWorkflowRuleData, UpsertWorkflowRuleResponses, VerifyGitHubInstallationData, VerifyGitHubInstallationResponses } from './types.gen';
-import { zAcceptOrganizationInvitationData, zAcceptOrganizationInvitationResponse, zAddOrganizationTeamMemberData, zAddOrganizationTeamMemberResponse, zArchiveProjectData, zArchiveProjectResponse, zAttachLabelToTaskData, zAttachLabelToTaskResponse, zBulkUpdateTasksData, zBulkUpdateTasksResponse, zCancelOrganizationInvitationData, zCheckOrganizationSlugData, zClearAllNotificationsData, zClearAllNotificationsResponse, zCreateActivityData, zCreateActivityResponse, zCreateColumnData, zCreateCommentData, zCreateCommentResponse, zCreateGitHubIntegrationData, zCreateGitHubIntegrationResponse, zCreateLabelData, zCreateLabelResponse, zCreateNotificationData, zCreateNotificationResponse, zCreateOrganizationData, zCreateOrganizationResponse, zCreateOrganizationTeamData, zCreateOrganizationTeamResponse, zCreateProjectData, zCreateProjectResponse, zCreateTaskCommentData, zCreateTaskCommentResponse, zCreateTaskData, zCreateTaskImageUploadData, zCreateTaskRelationData, zCreateTaskRelationResponse, zCreateTaskResponse, zCreateTimeEntryData, zCreateTimeEntryResponse, zDeleteColumnData, zDeleteCommentData, zDeleteCommentResponse, zDeleteGitHubIntegrationData, zDeleteGitHubIntegrationResponse, zDeleteLabelData, zDeleteLabelResponse, zDeleteOrganizationData, zDeleteOrganizationResponse, zDeleteProjectData, zDeleteProjectResponse, zDeleteTaskCommentData, zDeleteTaskCommentResponse, zDeleteTaskData, zDeleteTaskRelationData, zDeleteTaskRelationResponse, zDeleteTaskResponse, zDeleteWorkflowRuleData, zDetachLabelFromTaskData, zDetachLabelFromTaskResponse, zExportTasksData, zFinalizeTaskImageUploadData, zGetActivitiesData, zGetActivitiesResponse, zGetAssetData, zGetColumnsData, zGetConfigData, zGetConfigResponse, zGetExternalLinksByTaskData, zGetExternalLinksByTaskResponse, zGetGitHubAppInfoData, zGetGitHubAppInfoResponse, zGetGitHubIntegrationData, zGetGitHubIntegrationResponse, zGetInvitationDetailsData, zGetInvitationDetailsResponse, zGetLabelData, zGetLabelResponse, zGetOrganizationActiveMemberData, zGetOrganizationActiveMemberResponse, zGetOrganizationActiveMemberRoleData, zGetOrganizationFullOrganizationData, zGetOrganizationFullOrganizationResponse, zGetOrganizationInvitationData, zGetOrganizationInvitationResponse, zGetProjectData, zGetProjectResponse, zGetSessionData, zGetTaskCommentsData, zGetTaskCommentsResponse, zGetTaskData, zGetTaskLabelsData, zGetTaskLabelsResponse, zGetTaskRelationsData, zGetTaskResponse, zGetTaskTimeEntriesData, zGetTaskTimeEntriesResponse, zGetTimeEntryData, zGetTimeEntryResponse, zGetUserPendingInvitationsData, zGetUserPendingInvitationsResponse, zGetWorkflowRulesData, zGetWorkspaceLabelsData, zGetWorkspaceLabelsResponse, zGetWorkspaceMembersData, zGetWorkspaceMembersResponse, zGlobalSearchData, zGlobalSearchResponse, zHasOrganizationPermissionData, zHasOrganizationPermissionResponse, zImportGitHubIssuesData, zImportGitHubIssuesResponse, zImportTasksData, zInviteOrganizationMemberData, zInviteOrganizationMemberResponse, zLeaveOrganizationData, zListGitHubRepositoriesData, zListGitHubRepositoriesResponse, zListNotificationsData, zListNotificationsResponse, zListOrganizationData, zListOrganizationInvitationsData, zListOrganizationMembersData, zListOrganizationResponse, zListOrganizationTeamMembersData, zListOrganizationTeamMembersResponse, zListOrganizationTeamsData, zListOrganizationTeamsResponse, zListOrganizationUserInvitationsData, zListOrganizationUserInvitationsResponse, zListOrganizationUserTeamsData, zListOrganizationUserTeamsResponse, zListProjectsData, zListProjectsResponse, zListTasksData, zMarkAllNotificationsAsReadData, zMarkAllNotificationsAsReadResponse, zMarkNotificationAsReadData, zMarkNotificationAsReadResponse, zRejectOrganizationInvitationData, zRejectOrganizationInvitationResponse, zRemoveOrganizationMemberData, zRemoveOrganizationMemberResponse, zRemoveOrganizationTeamData, zRemoveOrganizationTeamMemberData, zRemoveOrganizationTeamMemberResponse, zRemoveOrganizationTeamResponse, zReorderColumnsData, zSetOrganizationActiveData, zSetOrganizationActiveResponse, zSetOrganizationActiveTeamData, zSetOrganizationActiveTeamResponse, zUnarchiveProjectData, zUnarchiveProjectResponse, zUpdateColumnData, zUpdateCommentData, zUpdateCommentResponse, zUpdateGitHubIntegrationData, zUpdateGitHubIntegrationResponse, zUpdateLabelData, zUpdateLabelResponse, zUpdateOrganizationData, zUpdateOrganizationMemberRoleData, zUpdateOrganizationMemberRoleResponse, zUpdateOrganizationResponse, zUpdateOrganizationTeamData, zUpdateOrganizationTeamResponse, zUpdateProjectData, zUpdateProjectResponse, zUpdateTaskAssigneeData, zUpdateTaskAssigneeResponse, zUpdateTaskCommentData, zUpdateTaskCommentResponse, zUpdateTaskData, zUpdateTaskDescriptionData, zUpdateTaskDescriptionResponse, zUpdateTaskDueDateData, zUpdateTaskDueDateResponse, zUpdateTaskPriorityData, zUpdateTaskPriorityResponse, zUpdateTaskResponse, zUpdateTaskStatusData, zUpdateTaskStatusResponse, zUpdateTaskTitleData, zUpdateTaskTitleResponse, zUpdateTimeEntryData, zUpdateTimeEntryResponse, zUpsertWorkflowRuleData, zVerifyGitHubInstallationData, zVerifyGitHubInstallationResponse } from './zod.gen';
+import type { AcceptOrganizationInvitationData, AcceptOrganizationInvitationErrors, AcceptOrganizationInvitationResponses, AddOrganizationTeamMemberData, AddOrganizationTeamMemberErrors, AddOrganizationTeamMemberResponses, CancelOrganizationInvitationData, CancelOrganizationInvitationErrors, CheckOrganizationSlugData, CheckOrganizationSlugErrors, ClearAllNotificationsData, ClearAllNotificationsResponses, CreateActivityData, CreateActivityResponses, CreateColumnData, CreateColumnResponses, CreateCommentData, CreateCommentResponses, CreateGitHubIntegrationData, CreateGitHubIntegrationResponses, CreateLabelData, CreateLabelResponses, CreateNotificationData, CreateNotificationResponses, CreateOrganizationData, CreateOrganizationErrors, CreateOrganizationResponses, CreateOrganizationTeamData, CreateOrganizationTeamErrors, CreateOrganizationTeamResponses, CreateProjectData, CreateProjectResponses, CreateTaskData, CreateTaskResponses, CreateTimeEntryData, CreateTimeEntryResponses, DeleteColumnData, DeleteColumnResponses, DeleteCommentData, DeleteCommentResponses, DeleteGitHubIntegrationData, DeleteGitHubIntegrationResponses, DeleteLabelData, DeleteLabelResponses, DeleteOrganizationData, DeleteOrganizationErrors, DeleteOrganizationResponses, DeleteProjectData, DeleteProjectResponses, DeleteTaskData, DeleteTaskResponses, DeleteWorkflowRuleData, DeleteWorkflowRuleResponses, ExportTasksData, ExportTasksResponses, GetActivitiesData, GetActivitiesResponses, GetColumnsData, GetColumnsResponses, GetConfigData, GetConfigResponses, GetExternalLinksByTaskData, GetExternalLinksByTaskResponses, GetGitHubAppInfoData, GetGitHubAppInfoResponses, GetGitHubIntegrationData, GetGitHubIntegrationResponses, GetInvitationDetailsData, GetInvitationDetailsResponses, GetLabelData, GetLabelResponses, GetOrganizationActiveMemberData, GetOrganizationActiveMemberErrors, GetOrganizationActiveMemberResponses, GetOrganizationActiveMemberRoleData, GetOrganizationActiveMemberRoleErrors, GetOrganizationFullOrganizationData, GetOrganizationFullOrganizationErrors, GetOrganizationFullOrganizationResponses, GetOrganizationInvitationData, GetOrganizationInvitationErrors, GetOrganizationInvitationResponses, GetProjectData, GetProjectResponses, GetTaskData, GetTaskLabelsData, GetTaskLabelsResponses, GetTaskResponses, GetTaskTimeEntriesData, GetTaskTimeEntriesResponses, GetTimeEntryData, GetTimeEntryResponses, GetUserPendingInvitationsData, GetUserPendingInvitationsResponses, GetWorkflowRulesData, GetWorkflowRulesResponses, GetWorkspaceLabelsData, GetWorkspaceLabelsResponses, GlobalSearchData, GlobalSearchResponses, HasOrganizationPermissionData, HasOrganizationPermissionErrors, HasOrganizationPermissionResponses, ImportGitHubIssuesData, ImportGitHubIssuesResponses, ImportTasksData, ImportTasksResponses, InviteOrganizationMemberData, InviteOrganizationMemberErrors, InviteOrganizationMemberResponses, LeaveOrganizationData, LeaveOrganizationErrors, ListGitHubRepositoriesData, ListGitHubRepositoriesResponses, ListNotificationsData, ListNotificationsResponses, ListOrganizationData, ListOrganizationErrors, ListOrganizationInvitationsData, ListOrganizationInvitationsErrors, ListOrganizationMembersData, ListOrganizationMembersErrors, ListOrganizationResponses, ListOrganizationTeamMembersData, ListOrganizationTeamMembersErrors, ListOrganizationTeamMembersResponses, ListOrganizationTeamsData, ListOrganizationTeamsErrors, ListOrganizationTeamsResponses, ListOrganizationUserInvitationsData, ListOrganizationUserInvitationsErrors, ListOrganizationUserInvitationsResponses, ListOrganizationUserTeamsData, ListOrganizationUserTeamsErrors, ListOrganizationUserTeamsResponses, ListProjectsData, ListProjectsResponses, ListTasksData, ListTasksResponses, MarkAllNotificationsAsReadData, MarkAllNotificationsAsReadResponses, MarkNotificationAsReadData, MarkNotificationAsReadResponses, RejectOrganizationInvitationData, RejectOrganizationInvitationErrors, RejectOrganizationInvitationResponses, RemoveOrganizationMemberData, RemoveOrganizationMemberErrors, RemoveOrganizationMemberResponses, RemoveOrganizationTeamData, RemoveOrganizationTeamErrors, RemoveOrganizationTeamMemberData, RemoveOrganizationTeamMemberErrors, RemoveOrganizationTeamMemberResponses, RemoveOrganizationTeamResponses, ReorderColumnsData, ReorderColumnsResponses, SetOrganizationActiveData, SetOrganizationActiveErrors, SetOrganizationActiveResponses, SetOrganizationActiveTeamData, SetOrganizationActiveTeamErrors, SetOrganizationActiveTeamResponses, UpdateColumnData, UpdateColumnResponses, UpdateCommentData, UpdateCommentResponses, UpdateGitHubIntegrationData, UpdateGitHubIntegrationErrors, UpdateGitHubIntegrationResponses, UpdateLabelData, UpdateLabelResponses, UpdateOrganizationData, UpdateOrganizationErrors, UpdateOrganizationMemberRoleData, UpdateOrganizationMemberRoleErrors, UpdateOrganizationMemberRoleResponses, UpdateOrganizationResponses, UpdateOrganizationTeamData, UpdateOrganizationTeamErrors, UpdateOrganizationTeamResponses, UpdateProjectData, UpdateProjectResponses, UpdateTaskAssigneeData, UpdateTaskAssigneeResponses, UpdateTaskData, UpdateTaskDescriptionData, UpdateTaskDescriptionResponses, UpdateTaskDueDateData, UpdateTaskDueDateResponses, UpdateTaskPriorityData, UpdateTaskPriorityResponses, UpdateTaskResponses, UpdateTaskStatusData, UpdateTaskStatusResponses, UpdateTaskTitleData, UpdateTaskTitleResponses, UpdateTimeEntryData, UpdateTimeEntryResponses, UpsertWorkflowRuleData, UpsertWorkflowRuleResponses, VerifyGitHubInstallationData, VerifyGitHubInstallationResponses } from './types.gen';
+import { zAcceptOrganizationInvitationData, zAcceptOrganizationInvitationResponse, zAddOrganizationTeamMemberData, zAddOrganizationTeamMemberResponse, zCancelOrganizationInvitationData, zCheckOrganizationSlugData, zClearAllNotificationsData, zClearAllNotificationsResponse, zCreateActivityData, zCreateActivityResponse, zCreateColumnData, zCreateCommentData, zCreateCommentResponse, zCreateGitHubIntegrationData, zCreateGitHubIntegrationResponse, zCreateLabelData, zCreateLabelResponse, zCreateNotificationData, zCreateNotificationResponse, zCreateOrganizationData, zCreateOrganizationResponse, zCreateOrganizationTeamData, zCreateOrganizationTeamResponse, zCreateProjectData, zCreateProjectResponse, zCreateTaskData, zCreateTaskResponse, zCreateTimeEntryData, zCreateTimeEntryResponse, zDeleteColumnData, zDeleteCommentData, zDeleteCommentResponse, zDeleteGitHubIntegrationData, zDeleteGitHubIntegrationResponse, zDeleteLabelData, zDeleteLabelResponse, zDeleteOrganizationData, zDeleteOrganizationResponse, zDeleteProjectData, zDeleteProjectResponse, zDeleteTaskData, zDeleteTaskResponse, zDeleteWorkflowRuleData, zExportTasksData, zGetActivitiesData, zGetActivitiesResponse, zGetColumnsData, zGetConfigData, zGetConfigResponse, zGetExternalLinksByTaskData, zGetExternalLinksByTaskResponse, zGetGitHubAppInfoData, zGetGitHubAppInfoResponse, zGetGitHubIntegrationData, zGetGitHubIntegrationResponse, zGetInvitationDetailsData, zGetInvitationDetailsResponse, zGetLabelData, zGetLabelResponse, zGetOrganizationActiveMemberData, zGetOrganizationActiveMemberResponse, zGetOrganizationActiveMemberRoleData, zGetOrganizationFullOrganizationData, zGetOrganizationFullOrganizationResponse, zGetOrganizationInvitationData, zGetOrganizationInvitationResponse, zGetProjectData, zGetProjectResponse, zGetTaskData, zGetTaskLabelsData, zGetTaskLabelsResponse, zGetTaskResponse, zGetTaskTimeEntriesData, zGetTaskTimeEntriesResponse, zGetTimeEntryData, zGetTimeEntryResponse, zGetUserPendingInvitationsData, zGetUserPendingInvitationsResponse, zGetWorkflowRulesData, zGetWorkspaceLabelsData, zGetWorkspaceLabelsResponse, zGlobalSearchData, zGlobalSearchResponse, zHasOrganizationPermissionData, zHasOrganizationPermissionResponse, zImportGitHubIssuesData, zImportGitHubIssuesResponse, zImportTasksData, zInviteOrganizationMemberData, zInviteOrganizationMemberResponse, zLeaveOrganizationData, zListGitHubRepositoriesData, zListGitHubRepositoriesResponse, zListNotificationsData, zListNotificationsResponse, zListOrganizationData, zListOrganizationInvitationsData, zListOrganizationMembersData, zListOrganizationResponse, zListOrganizationTeamMembersData, zListOrganizationTeamMembersResponse, zListOrganizationTeamsData, zListOrganizationTeamsResponse, zListOrganizationUserInvitationsData, zListOrganizationUserInvitationsResponse, zListOrganizationUserTeamsData, zListOrganizationUserTeamsResponse, zListProjectsData, zListProjectsResponse, zListTasksData, zMarkAllNotificationsAsReadData, zMarkAllNotificationsAsReadResponse, zMarkNotificationAsReadData, zMarkNotificationAsReadResponse, zRejectOrganizationInvitationData, zRejectOrganizationInvitationResponse, zRemoveOrganizationMemberData, zRemoveOrganizationMemberResponse, zRemoveOrganizationTeamData, zRemoveOrganizationTeamMemberData, zRemoveOrganizationTeamMemberResponse, zRemoveOrganizationTeamResponse, zReorderColumnsData, zSetOrganizationActiveData, zSetOrganizationActiveResponse, zSetOrganizationActiveTeamData, zSetOrganizationActiveTeamResponse, zUpdateColumnData, zUpdateCommentData, zUpdateCommentResponse, zUpdateGitHubIntegrationData, zUpdateGitHubIntegrationResponse, zUpdateLabelData, zUpdateLabelResponse, zUpdateOrganizationData, zUpdateOrganizationMemberRoleData, zUpdateOrganizationMemberRoleResponse, zUpdateOrganizationResponse, zUpdateOrganizationTeamData, zUpdateOrganizationTeamResponse, zUpdateProjectData, zUpdateProjectResponse, zUpdateTaskAssigneeData, zUpdateTaskAssigneeResponse, zUpdateTaskData, zUpdateTaskDescriptionData, zUpdateTaskDescriptionResponse, zUpdateTaskDueDateData, zUpdateTaskDueDateResponse, zUpdateTaskPriorityData, zUpdateTaskPriorityResponse, zUpdateTaskResponse, zUpdateTaskStatusData, zUpdateTaskStatusResponse, zUpdateTaskTitleData, zUpdateTaskTitleResponse, zUpdateTimeEntryData, zUpdateTimeEntryResponse, zUpsertWorkflowRuleData, zVerifyGitHubInstallationData, zVerifyGitHubInstallationResponse } from './zod.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean> = Options2<TData, ThrowOnError> & {
     /**
@@ -18,28 +18,6 @@ export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends 
      */
     meta?: Record<string, unknown>;
 };
-
-/**
- * Get Session
- *
- * Get the current authenticated session
- */
-export const getSession = <ThrowOnError extends boolean = false>(options?: Options<GetSessionData, ThrowOnError>) => (options?.client ?? client).get<GetSessionResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zGetSessionData.parseAsync(data),
-    url: '/auth/get-session',
-    ...options
-});
-
-/**
- * Get Asset
- *
- * Download an uploaded asset by ID
- */
-export const getAsset = <ThrowOnError extends boolean = false>(options: Options<GetAssetData, ThrowOnError>) => (options.client ?? client).get<GetAssetResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zGetAssetData.parseAsync(data),
-    url: '/asset/{id}',
-    ...options
-});
 
 /**
  * Get Config
@@ -72,7 +50,7 @@ export const listProjects = <ThrowOnError extends boolean = false>(options: Opti
  *
  * Create a new project in a workspace
  */
-export const createProject = <ThrowOnError extends boolean = false>(options: Options<CreateProjectData, ThrowOnError>) => (options.client ?? client).post<CreateProjectResponses, unknown, ThrowOnError>({
+export const createProject = <ThrowOnError extends boolean = false>(options?: Options<CreateProjectData, ThrowOnError>) => (options?.client ?? client).post<CreateProjectResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateProjectData.parseAsync(data),
     responseValidator: async (data) => await zCreateProjectResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -80,7 +58,7 @@ export const createProject = <ThrowOnError extends boolean = false>(options: Opt
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -128,32 +106,6 @@ export const updateProject = <ThrowOnError extends boolean = false>(options: Opt
 });
 
 /**
- * Archive Project
- *
- * Archive a project by ID
- */
-export const archiveProject = <ThrowOnError extends boolean = false>(options: Options<ArchiveProjectData, ThrowOnError>) => (options.client ?? client).put<ArchiveProjectResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zArchiveProjectData.parseAsync(data),
-    responseValidator: async (data) => await zArchiveProjectResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/project/{id}/archive',
-    ...options
-});
-
-/**
- * Unarchive Project
- *
- * Unarchive a project by ID
- */
-export const unarchiveProject = <ThrowOnError extends boolean = false>(options: Options<UnarchiveProjectData, ThrowOnError>) => (options.client ?? client).put<UnarchiveProjectResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zUnarchiveProjectData.parseAsync(data),
-    responseValidator: async (data) => await zUnarchiveProjectResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/project/{id}/unarchive',
-    ...options
-});
-
-/**
  * List Tasks
  *
  * Get all tasks for a specific project
@@ -163,23 +115,6 @@ export const listTasks = <ThrowOnError extends boolean = false>(options: Options
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/task/tasks/{projectId}',
     ...options
-});
-
-/**
- * Bulk Update Tasks
- *
- * Perform bulk operations on multiple tasks
- */
-export const bulkUpdateTasks = <ThrowOnError extends boolean = false>(options: Options<BulkUpdateTasksData, ThrowOnError>) => (options.client ?? client).patch<BulkUpdateTasksResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zBulkUpdateTasksData.parseAsync(data),
-    responseValidator: async (data) => await zBulkUpdateTasksResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task/bulk',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
 });
 
 /**
@@ -356,38 +291,6 @@ export const updateTaskTitle = <ThrowOnError extends boolean = false>(options: O
 });
 
 /**
- * Create Task Image Upload
- *
- * Create a presigned image upload URL for a task description or comment
- */
-export const createTaskImageUpload = <ThrowOnError extends boolean = false>(options: Options<CreateTaskImageUploadData, ThrowOnError>) => (options.client ?? client).put<CreateTaskImageUploadResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zCreateTaskImageUploadData.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task/image-upload/{id}',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
- * Finalize Task Image Upload
- *
- * Finalize an uploaded task image and create a private asset record
- */
-export const finalizeTaskImageUpload = <ThrowOnError extends boolean = false>(options: Options<FinalizeTaskImageUploadData, ThrowOnError>) => (options.client ?? client).post<FinalizeTaskImageUploadResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zFinalizeTaskImageUploadData.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task/image-upload/{id}/finalize',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
  * Update Task Description
  *
  * Update only the description of a task
@@ -494,7 +397,7 @@ export const getActivities = <ThrowOnError extends boolean = false>(options: Opt
  *
  * Create a new activity (system-generated event)
  */
-export const createActivity = <ThrowOnError extends boolean = false>(options: Options<CreateActivityData, ThrowOnError>) => (options.client ?? client).post<CreateActivityResponses, unknown, ThrowOnError>({
+export const createActivity = <ThrowOnError extends boolean = false>(options?: Options<CreateActivityData, ThrowOnError>) => (options?.client ?? client).post<CreateActivityResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateActivityData.parseAsync(data),
     responseValidator: async (data) => await zCreateActivityResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -502,7 +405,7 @@ export const createActivity = <ThrowOnError extends boolean = false>(options: Op
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -511,7 +414,7 @@ export const createActivity = <ThrowOnError extends boolean = false>(options: Op
  *
  * Delete a comment
  */
-export const deleteComment = <ThrowOnError extends boolean = false>(options: Options<DeleteCommentData, ThrowOnError>) => (options.client ?? client).delete<DeleteCommentResponses, unknown, ThrowOnError>({
+export const deleteComment = <ThrowOnError extends boolean = false>(options?: Options<DeleteCommentData, ThrowOnError>) => (options?.client ?? client).delete<DeleteCommentResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zDeleteCommentData.parseAsync(data),
     responseValidator: async (data) => await zDeleteCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -519,7 +422,7 @@ export const deleteComment = <ThrowOnError extends boolean = false>(options: Opt
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -528,7 +431,7 @@ export const deleteComment = <ThrowOnError extends boolean = false>(options: Opt
  *
  * Create a new comment on a task
  */
-export const createComment = <ThrowOnError extends boolean = false>(options: Options<CreateCommentData, ThrowOnError>) => (options.client ?? client).post<CreateCommentResponses, unknown, ThrowOnError>({
+export const createComment = <ThrowOnError extends boolean = false>(options?: Options<CreateCommentData, ThrowOnError>) => (options?.client ?? client).post<CreateCommentResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateCommentData.parseAsync(data),
     responseValidator: async (data) => await zCreateCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -536,7 +439,7 @@ export const createComment = <ThrowOnError extends boolean = false>(options: Opt
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -545,7 +448,7 @@ export const createComment = <ThrowOnError extends boolean = false>(options: Opt
  *
  * Update an existing comment
  */
-export const updateComment = <ThrowOnError extends boolean = false>(options: Options<UpdateCommentData, ThrowOnError>) => (options.client ?? client).put<UpdateCommentResponses, unknown, ThrowOnError>({
+export const updateComment = <ThrowOnError extends boolean = false>(options?: Options<UpdateCommentData, ThrowOnError>) => (options?.client ?? client).put<UpdateCommentResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zUpdateCommentData.parseAsync(data),
     responseValidator: async (data) => await zUpdateCommentResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -553,67 +456,7 @@ export const updateComment = <ThrowOnError extends boolean = false>(options: Opt
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
- * Get Task Comments
- *
- * Get all comments for a specific task
- */
-export const getTaskComments = <ThrowOnError extends boolean = false>(options: Options<GetTaskCommentsData, ThrowOnError>) => (options.client ?? client).get<GetTaskCommentsResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zGetTaskCommentsData.parseAsync(data),
-    responseValidator: async (data) => await zGetTaskCommentsResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/comment/{taskId}',
-    ...options
-});
-
-/**
- * Create Task Comment
- *
- * Create a new comment on a task
- */
-export const createTaskComment = <ThrowOnError extends boolean = false>(options: Options<CreateTaskCommentData, ThrowOnError>) => (options.client ?? client).post<CreateTaskCommentResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zCreateTaskCommentData.parseAsync(data),
-    responseValidator: async (data) => await zCreateTaskCommentResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/comment/{taskId}',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
- * Delete Task Comment
- *
- * Delete a comment (author only)
- */
-export const deleteTaskComment = <ThrowOnError extends boolean = false>(options: Options<DeleteTaskCommentData, ThrowOnError>) => (options.client ?? client).delete<DeleteTaskCommentResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zDeleteTaskCommentData.parseAsync(data),
-    responseValidator: async (data) => await zDeleteTaskCommentResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/comment/{id}',
-    ...options
-});
-
-/**
- * Update Task Comment
- *
- * Update an existing comment (author only)
- */
-export const updateTaskComment = <ThrowOnError extends boolean = false>(options: Options<UpdateTaskCommentData, ThrowOnError>) => (options.client ?? client).put<UpdateTaskCommentResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zUpdateTaskCommentData.parseAsync(data),
-    responseValidator: async (data) => await zUpdateTaskCommentResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/comment/{id}',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -665,7 +508,7 @@ export const updateTimeEntry = <ThrowOnError extends boolean = false>(options: O
  *
  * Create a new time entry for a task
  */
-export const createTimeEntry = <ThrowOnError extends boolean = false>(options: Options<CreateTimeEntryData, ThrowOnError>) => (options.client ?? client).post<CreateTimeEntryResponses, unknown, ThrowOnError>({
+export const createTimeEntry = <ThrowOnError extends boolean = false>(options?: Options<CreateTimeEntryData, ThrowOnError>) => (options?.client ?? client).post<CreateTimeEntryResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateTimeEntryData.parseAsync(data),
     responseValidator: async (data) => await zCreateTimeEntryResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -673,7 +516,7 @@ export const createTimeEntry = <ThrowOnError extends boolean = false>(options: O
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -708,7 +551,7 @@ export const getWorkspaceLabels = <ThrowOnError extends boolean = false>(options
  *
  * Create a new label in a workspace
  */
-export const createLabel = <ThrowOnError extends boolean = false>(options: Options<CreateLabelData, ThrowOnError>) => (options.client ?? client).post<CreateLabelResponses, unknown, ThrowOnError>({
+export const createLabel = <ThrowOnError extends boolean = false>(options?: Options<CreateLabelData, ThrowOnError>) => (options?.client ?? client).post<CreateLabelResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateLabelData.parseAsync(data),
     responseValidator: async (data) => await zCreateLabelResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -716,7 +559,7 @@ export const createLabel = <ThrowOnError extends boolean = false>(options: Optio
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -764,36 +607,6 @@ export const updateLabel = <ThrowOnError extends boolean = false>(options: Optio
 });
 
 /**
- * Detach Label From Task
- *
- * Detach a label from its current task
- */
-export const detachLabelFromTask = <ThrowOnError extends boolean = false>(options: Options<DetachLabelFromTaskData, ThrowOnError>) => (options.client ?? client).delete<DetachLabelFromTaskResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zDetachLabelFromTaskData.parseAsync(data),
-    responseValidator: async (data) => await zDetachLabelFromTaskResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/label/{id}/task',
-    ...options
-});
-
-/**
- * Attach Label To Task
- *
- * Attach an existing label to a task
- */
-export const attachLabelToTask = <ThrowOnError extends boolean = false>(options: Options<AttachLabelToTaskData, ThrowOnError>) => (options.client ?? client).put<AttachLabelToTaskResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zAttachLabelToTaskData.parseAsync(data),
-    responseValidator: async (data) => await zAttachLabelToTaskResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/label/{id}/task',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
  * List Notifications
  *
  * Get all notifications for the current user
@@ -811,7 +624,7 @@ export const listNotifications = <ThrowOnError extends boolean = false>(options?
  *
  * Create a new notification for a user
  */
-export const createNotification = <ThrowOnError extends boolean = false>(options: Options<CreateNotificationData, ThrowOnError>) => (options.client ?? client).post<CreateNotificationResponses, unknown, ThrowOnError>({
+export const createNotification = <ThrowOnError extends boolean = false>(options?: Options<CreateNotificationData, ThrowOnError>) => (options?.client ?? client).post<CreateNotificationResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zCreateNotificationData.parseAsync(data),
     responseValidator: async (data) => await zCreateNotificationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -819,7 +632,7 @@ export const createNotification = <ThrowOnError extends boolean = false>(options
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -906,7 +719,7 @@ export const listGitHubRepositories = <ThrowOnError extends boolean = false>(opt
  *
  * Verify GitHub app installation for a repository
  */
-export const verifyGitHubInstallation = <ThrowOnError extends boolean = false>(options: Options<VerifyGitHubInstallationData, ThrowOnError>) => (options.client ?? client).post<VerifyGitHubInstallationResponses, unknown, ThrowOnError>({
+export const verifyGitHubInstallation = <ThrowOnError extends boolean = false>(options?: Options<VerifyGitHubInstallationData, ThrowOnError>) => (options?.client ?? client).post<VerifyGitHubInstallationResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zVerifyGitHubInstallationData.parseAsync(data),
     responseValidator: async (data) => await zVerifyGitHubInstallationResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -914,7 +727,7 @@ export const verifyGitHubInstallation = <ThrowOnError extends boolean = false>(o
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
 });
 
@@ -983,7 +796,7 @@ export const createGitHubIntegration = <ThrowOnError extends boolean = false>(op
  *
  * Import GitHub issues as tasks
  */
-export const importGitHubIssues = <ThrowOnError extends boolean = false>(options: Options<ImportGitHubIssuesData, ThrowOnError>) => (options.client ?? client).post<ImportGitHubIssuesResponses, unknown, ThrowOnError>({
+export const importGitHubIssues = <ThrowOnError extends boolean = false>(options?: Options<ImportGitHubIssuesData, ThrowOnError>) => (options?.client ?? client).post<ImportGitHubIssuesResponses, unknown, ThrowOnError>({
     requestValidator: async (data) => await zImportGitHubIssuesData.parseAsync(data),
     responseValidator: async (data) => await zImportGitHubIssuesResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
@@ -991,50 +804,8 @@ export const importGitHubIssues = <ThrowOnError extends boolean = false>(options
     ...options,
     headers: {
         'Content-Type': 'application/json',
-        ...options.headers
+        ...options?.headers
     }
-});
-
-/**
- * Get Task Relations
- *
- * Get all relations for a task
- */
-export const getTaskRelations = <ThrowOnError extends boolean = false>(options: Options<GetTaskRelationsData, ThrowOnError>) => (options.client ?? client).get<GetTaskRelationsResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zGetTaskRelationsData.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task-relation/{taskId}',
-    ...options
-});
-
-/**
- * Create Task Relation
- *
- * Create a relation between two tasks
- */
-export const createTaskRelation = <ThrowOnError extends boolean = false>(options: Options<CreateTaskRelationData, ThrowOnError>) => (options.client ?? client).post<CreateTaskRelationResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zCreateTaskRelationData.parseAsync(data),
-    responseValidator: async (data) => await zCreateTaskRelationResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task-relation',
-    ...options,
-    headers: {
-        'Content-Type': 'application/json',
-        ...options.headers
-    }
-});
-
-/**
- * Delete Task Relation
- *
- * Delete a task relation
- */
-export const deleteTaskRelation = <ThrowOnError extends boolean = false>(options: Options<DeleteTaskRelationData, ThrowOnError>) => (options.client ?? client).delete<DeleteTaskRelationResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zDeleteTaskRelationData.parseAsync(data),
-    responseValidator: async (data) => await zDeleteTaskRelationResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/task-relation/{id}',
-    ...options
 });
 
 /**
@@ -1113,19 +884,6 @@ export const getInvitationDetails = <ThrowOnError extends boolean = false>(optio
     responseValidator: async (data) => await zGetInvitationDetailsResponse.parseAsync(data),
     security: [{ scheme: 'bearer', type: 'http' }],
     url: '/invitation/{id}',
-    ...options
-});
-
-/**
- * Get Workspace Members
- *
- * Get all members of a workspace
- */
-export const getWorkspaceMembers = <ThrowOnError extends boolean = false>(options: Options<GetWorkspaceMembersData, ThrowOnError>) => (options.client ?? client).get<GetWorkspaceMembersResponses, unknown, ThrowOnError>({
-    requestValidator: async (data) => await zGetWorkspaceMembersData.parseAsync(data),
-    responseValidator: async (data) => await zGetWorkspaceMembersResponse.parseAsync(data),
-    security: [{ scheme: 'bearer', type: 'http' }],
-    url: '/workspace/{workspaceId}/members',
     ...options
 });
 

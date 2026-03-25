@@ -3,12 +3,7 @@ import { z } from 'zod'
 
 import { env } from '#/env'
 import { listProjects } from '#/kaneo'
-import { client } from '#/kaneo/client.gen'
 import { zListProjectsData, zListProjectsResponse } from '#/kaneo/zod.gen'
-
-client.setConfig({
-	baseUrl: env.KANEO_API_URL,
-})
 
 const listProjectsDef = toolDefinition({
 	name: 'list_projects',
