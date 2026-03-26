@@ -3,7 +3,21 @@ import { createAnthropicChat } from '@tanstack/ai-anthropic'
 import { createFileRoute } from '@tanstack/react-router'
 
 import { env } from '#/env'
-import { listProjectsServer, listWorkspacesServer } from '#/tools/projects'
+import {
+	createProjectServer,
+	deleteProjectServer,
+	getProjectServer,
+	listProjectsServer,
+	listWorkspacesServer,
+	updateProjectServer,
+} from '#/tools/projects'
+import {
+	createTaskServer,
+	deleteTaskServer,
+	getTaskServer,
+	listTasksServer,
+	updateTaskServer,
+} from '#/tools/tasks'
 
 const SYSTEM_PROMPT = `You are the helpful assistant of the tech product manager. You manage the kanban boards via the given tools.
 `
@@ -32,7 +46,19 @@ export const Route = createFileRoute('/demo/api/ai/chat')({
 
 					const stream = chat({
 						adapter,
-						tools: [listProjectsServer, listWorkspacesServer],
+						tools: [
+							listProjectsServer,
+							listWorkspacesServer,
+							getProjectServer,
+							createProjectServer,
+							updateProjectServer,
+							deleteProjectServer,
+							listTasksServer,
+							getTaskServer,
+							createTaskServer,
+							updateTaskServer,
+							deleteTaskServer,
+						],
 						systemPrompts: [SYSTEM_PROMPT],
 						agentLoopStrategy: maxIterations(5),
 						messages,
