@@ -40,13 +40,14 @@ const listWorkspacesDef = toolDefinition({
 export const listWorkspacesServer = listWorkspacesDef.server(async () => {
 	const { data, error } = await listOrganization({
 		auth: env.KANEO_API_TOKEN,
+		requestValidator: undefined,
 		responseValidator: undefined, // ignore validation: https://github.com/usekaneo/kaneo/issues/1087
 	})
 	if (error) {
-		return { error: 'failed to fetch projects' }
+		return { error: 'failed to fetch workspaces' }
 	}
 	if (!data) {
-		return { error: 'no projects' }
+		return { error: 'no workspaces' }
 	}
-	return data
+	return data.map((d) => ({ ...d, logo: d.logo ?? '', metadata: d.metadata ?? '', description: d.description ?? '' }))
 })
