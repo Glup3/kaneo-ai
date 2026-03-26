@@ -2,6 +2,8 @@ import { TanStackDevtools } from '@tanstack/react-devtools'
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
 
+import { TooltipProvider } from '#/components/ui/tooltip'
+
 import Footer from '../components/Footer'
 import Header from '../components/Header'
 
@@ -42,7 +44,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
 			</head>
 			<body className="font-sans [overflow-wrap:anywhere] antialiased selection:bg-[rgba(79,184,178,0.24)]">
 				<Header />
-				{children}
+				<TooltipProvider>{children}</TooltipProvider>
 				<Footer />
 				<TanStackDevtools
 					config={{
